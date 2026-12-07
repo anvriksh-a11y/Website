@@ -13,6 +13,7 @@ import {
   Filter
 } from 'lucide-react';
 import Reveal from '../../Reveal';
+import { trackCTA } from '../../../utils/analytics';
 
 export const GTMOSHero: React.FC = () => {
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
@@ -81,9 +82,9 @@ export const GTMOSHero: React.FC = () => {
 
             {/* Core Headlines */}
             <h1 className="text-4xl sm:text-5xl md:text-5xl lg:text-6xl font-[800] tracking-tight leading-[1.08] text-[#141912]">
-              Your Entire Go-To-Market Engine.{' '}
+              Genquantaa GTM OS:{' '}
               <span className="text-[#003D2B]">
-                Powered by AI.
+                Your AI Go-To-Market Engine.
               </span>
             </h1>
 
@@ -101,7 +102,10 @@ export const GTMOSHero: React.FC = () => {
             {/* CTAs Button Row */}
             <div className="flex flex-wrap items-center gap-3.5 sm:gap-4 pt-1">
               <button
-                onClick={() => scrollTo('modules-section')}
+                onClick={() => {
+                  trackCTA('Explore the Platform - GTMOS Hero', '#modules-section');
+                  scrollTo('modules-section');
+                }}
                 className="px-6 sm:px-7 py-3.5 rounded-full bg-[#003D2B] hover:bg-[#022D20] text-white font-bold text-sm sm:text-base shadow-[0_4px_14px_rgba(0,61,43,0.22)] hover:shadow-[0_6px_20px_rgba(0,61,43,0.32)] hover:scale-[1.03] active:scale-[0.98] transition-all duration-200 flex items-center gap-2 group cursor-pointer"
               >
                 <span>Explore the Platform</span>
@@ -109,7 +113,10 @@ export const GTMOSHero: React.FC = () => {
               </button>
 
               <button
-                onClick={() => scrollTo('contact-section')}
+                onClick={() => {
+                  trackCTA('Get a Product Demo - GTMOS Hero', '#contact-section');
+                  scrollTo('contact-section');
+                }}
                 className="px-6 sm:px-7 py-3.5 rounded-full bg-white hover:bg-[#EAEFE5] border border-[#D5E1CE] text-[#141912] hover:text-[#003D2B] font-semibold text-sm sm:text-base shadow-xs hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 flex items-center gap-2 cursor-pointer"
               >
                 <Sparkles className="w-4 h-4 text-[#003D2B]" />
@@ -117,7 +124,10 @@ export const GTMOSHero: React.FC = () => {
               </button>
 
               <button
-                onClick={() => scrollTo('pricing-section')}
+                onClick={() => {
+                  trackCTA('View Plans - GTMOS Hero', '#pricing-section');
+                  scrollTo('pricing-section');
+                }}
                 className="px-5 sm:px-6 py-3.5 rounded-full bg-[#E3EDE0] hover:bg-[#D5E1CE] border border-[#D3E2CF] text-[#003D2B] font-bold text-sm transition-all duration-200 flex items-center gap-1.5 cursor-pointer"
               >
                 <span>View Plans</span>

@@ -61,12 +61,12 @@ const GenAI: React.FC = () => {
             style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         >
             <SEO
-                title="Generative AI & Sovereign LLM Solutions | ANVRiksh Tech Solutions LLP"
-                description="Unlock enterprise Generative AI: Custom Multi-Agent RAG systems, domain-specific LLM fine-tuning, secure vector databases, and sovereign private AI architectures."
-                keywords="Generative AI India, Enterprise GenAI, Custom RAG Systems, LLM Fine-Tuning, Sovereign AI, Vector Search, AI Agents, NLP, Llama 3, Claude, GPT-4o, ANVRiksh Tech Solutions LLP"
+                title="Generative AI & Custom LLM Services in India | ANVRiksh"
+                description="Unlock enterprise Generative AI and large language model (LLM) services across Bangalore, Karnataka & India: Multi-Agent RAG systems, LLM fine-tuning, vector search, and private AI."
+                keywords="Generative AI India, large language model LLM services Bangalore, Enterprise GenAI Karnataka, Custom RAG Systems, LLM Fine-Tuning, Sovereign AI, Vector Search, AI Agents, ANVRiksh Tech Solutions LLP"
                 canonicalUrl="https://anvriksh.com/gen-ai"
                 structuredData={structuredData}
-                ogImage="/og-image.png"
+                ogImage="/og-image.jpg"
             />
             {/* Hero Section */}
             <section className="relative pt-32 pb-24 md:pt-48 md:pb-32 overflow-hidden">
@@ -86,9 +86,9 @@ const GenAI: React.FC = () => {
                             Neural Architecture
                         </div> */}
 
-                        <h1 className="text-5xl md:text-7xl font-semibold leading-tight mb-6 pb-2 bg-gradient-to-b from-[#141912] to-[#526B3D] bg-clip-text text-transparent tracking-tight">
-                            Understanding the <br />
-                            <span>Brain Behind the Bot</span>
+                        <h1 className="text-4xl sm:text-5xl md:text-7xl font-semibold leading-tight mb-6 pb-2 bg-gradient-to-b from-[#141912] to-[#526B3D] bg-clip-text text-transparent tracking-tight">
+                            Generative AI &amp; <br />
+                            <span>Sovereign LLM Services</span>
                         </h1>
 
                         <p className="text-lg md:text-xl text-[#5C6B57] max-w-2xl mx-auto mb-16 leading-relaxed">

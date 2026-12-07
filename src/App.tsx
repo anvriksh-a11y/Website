@@ -1,27 +1,29 @@
+import { Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import Home from './pages/Home';
-import GenAI from './pages/GenAI';
-import SoftwareSolutions from './pages/SoftwareSolutions';
-import CaseStudies from './pages/resources/CaseStudies';
-import Blogs from './pages/resources/Blogs';
-import Ebooks from './pages/resources/Ebooks';
-import WhoWeAre from './pages/company/WhoWeAre';
-import ContactUs from './pages/company/ContactUs';
-import Article from './pages/Article';
-import Whitepaper from './pages/resources/Whitepaper';
-import PrivacyPolicy from './pages/legal/PrivacyPolicy';
-import TermsAndConditions from './pages/legal/TermsAndConditions';
-import DigitalMarketing from './pages/DigitalMarketing';
-import GenquantaaGTMOS from './pages/products/GenquantaaGTMOS';
-import CallingAgent from './pages/CallingAgent';
-import DataSolutions from './pages/DataSolutions';
-import AgenticAI from './pages/AgenticAI';
 import WhatsAppBot from './components/WhatsAppBot';
 import AnalyticsTracker from './components/AnalyticsTracker';
 import ScrollToTop from './components/ScrollToTop';
 import AmbientBackground from './components/AmbientBackground';
+
+const Home = lazy(() => import('./pages/Home'));
+const GenAI = lazy(() => import('./pages/GenAI'));
+const SoftwareSolutions = lazy(() => import('./pages/SoftwareSolutions'));
+const CaseStudies = lazy(() => import('./pages/resources/CaseStudies'));
+const Blogs = lazy(() => import('./pages/resources/Blogs'));
+const Ebooks = lazy(() => import('./pages/resources/Ebooks'));
+const WhoWeAre = lazy(() => import('./pages/company/WhoWeAre'));
+const ContactUs = lazy(() => import('./pages/company/ContactUs'));
+const Article = lazy(() => import('./pages/Article'));
+const Whitepaper = lazy(() => import('./pages/resources/Whitepaper'));
+const PrivacyPolicy = lazy(() => import('./pages/legal/PrivacyPolicy'));
+const TermsAndConditions = lazy(() => import('./pages/legal/TermsAndConditions'));
+const DigitalMarketing = lazy(() => import('./pages/DigitalMarketing'));
+const GenquantaaGTMOS = lazy(() => import('./pages/products/GenquantaaGTMOS'));
+const CallingAgent = lazy(() => import('./pages/CallingAgent'));
+const DataSolutions = lazy(() => import('./pages/DataSolutions'));
+const AgenticAI = lazy(() => import('./pages/AgenticAI'));
 
 function App() {
   return (
@@ -33,38 +35,46 @@ function App() {
         <AmbientBackground variant="light" />
         <Navbar />
         <main className="relative z-[1]">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/calling-agent" element={<CallingAgent />} />
-            <Route path="/callingagent" element={<Navigate to="/calling-agent" replace />} />
-            <Route path="/data-solutions" element={<DataSolutions />} />
-            <Route path="/data-engineering" element={<Navigate to="/data-solutions" replace />} />
-            <Route path="/cloud-data-engineering" element={<Navigate to="/data-solutions" replace />} />
-            <Route path="/gen-ai" element={<GenAI />} />
-            <Route path="/software-solutions" element={<SoftwareSolutions />} />
-            <Route path="/digital-marketing" element={<DigitalMarketing />} />
-            <Route path="/services/digital-marketing" element={<Navigate to="/digital-marketing" replace />} />
-            <Route path="/agentic-ai" element={<AgenticAI />} />
-            <Route path="/services/agentic-ai" element={<Navigate to="/agentic-ai" replace />} />
-            <Route path="/resources/case-studies" element={<CaseStudies />} />
-            <Route path="/resources/blogs" element={<Blogs />} />
-            <Route path="/blogs" element={<Navigate to="/resources/blogs" replace />} />
-            <Route path="/blog" element={<Navigate to="/resources/blogs" replace />} />
-            <Route path="/resources/ebooks" element={<Ebooks />} />
-            <Route path="/resources/whitepaper" element={<Whitepaper />} />
-            <Route path="/company/who-we-are" element={<WhoWeAre />} />
-            <Route path="/company/contact-us" element={<ContactUs />} />
-            <Route path="/company/technical-partners" element={<Navigate to="/company/who-we-are" replace />} />
-            <Route path="/platform" element={<GenquantaaGTMOS />} />
-            <Route path="/products/genquantaa-gtm-os" element={<Navigate to="/platform" replace />} />
-            <Route path="/products/gtm-os" element={<Navigate to="/platform" replace />} />
-            <Route path="/products" element={<Navigate to="/platform" replace />} />
-            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-            <Route path="/privacy" element={<Navigate to="/privacy-policy" replace />} />
-            <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
-            <Route path="/terms" element={<Navigate to="/terms-and-conditions" replace />} />
-            <Route path="/:slug" element={<Article />} />
-          </Routes>
+          <Suspense
+            fallback={
+              <div className="min-h-[60vh] flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full border-2 border-[#003D2B] border-t-transparent animate-spin" aria-label="Loading page" />
+              </div>
+            }
+          >
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/calling-agent" element={<CallingAgent />} />
+              <Route path="/callingagent" element={<Navigate to="/calling-agent" replace />} />
+              <Route path="/data-solutions" element={<DataSolutions />} />
+              <Route path="/data-engineering" element={<Navigate to="/data-solutions" replace />} />
+              <Route path="/cloud-data-engineering" element={<Navigate to="/data-solutions" replace />} />
+              <Route path="/gen-ai" element={<GenAI />} />
+              <Route path="/software-solutions" element={<SoftwareSolutions />} />
+              <Route path="/digital-marketing" element={<DigitalMarketing />} />
+              <Route path="/services/digital-marketing" element={<Navigate to="/digital-marketing" replace />} />
+              <Route path="/agentic-ai" element={<AgenticAI />} />
+              <Route path="/services/agentic-ai" element={<Navigate to="/agentic-ai" replace />} />
+              <Route path="/resources/case-studies" element={<CaseStudies />} />
+              <Route path="/resources/blogs" element={<Blogs />} />
+              <Route path="/blogs" element={<Navigate to="/resources/blogs" replace />} />
+              <Route path="/blog" element={<Navigate to="/resources/blogs" replace />} />
+              <Route path="/resources/ebooks" element={<Ebooks />} />
+              <Route path="/resources/whitepaper" element={<Whitepaper />} />
+              <Route path="/company/who-we-are" element={<WhoWeAre />} />
+              <Route path="/company/contact-us" element={<ContactUs />} />
+              <Route path="/company/technical-partners" element={<Navigate to="/company/who-we-are" replace />} />
+              <Route path="/platform" element={<GenquantaaGTMOS />} />
+              <Route path="/products/genquantaa-gtm-os" element={<Navigate to="/platform" replace />} />
+              <Route path="/products/gtm-os" element={<Navigate to="/platform" replace />} />
+              <Route path="/products" element={<Navigate to="/platform" replace />} />
+              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+              <Route path="/privacy" element={<Navigate to="/privacy-policy" replace />} />
+              <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
+              <Route path="/terms" element={<Navigate to="/terms-and-conditions" replace />} />
+              <Route path="/:slug" element={<Article />} />
+            </Routes>
+          </Suspense>
         </main>
         <Footer />
         <WhatsAppBot />

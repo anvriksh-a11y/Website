@@ -153,12 +153,12 @@ const SoftwareSolutions: React.FC = () => {
     return (
         <div className="bg-[#F4F7EE] text-[#141912] font-sans w-full min-h-screen flex flex-col items-center select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <SEO
-                title="Custom Software, Web Development & SEO/AEO/GEO Engine | ANVRiksh"
-                description="Scale your digital presence with enterprise custom software, modern web development, and our proprietary SEO, AEO (Answer Engine) & GEO (Generative Engine) optimization framework."
-                keywords="custom software development, website development, SEO optimization, AEO engine, answer engine optimization, GEO engine, generative engine optimization, enterprise web applications, react development, node.js, cloud devops, anvriksh"
+                title="Custom Software, Web Development & SEO/AEO/GEO | ANVRiksh"
+                description="Scale your digital presence with enterprise custom software development, modern web engineering, and our SEO, AEO (Answer Engine) & GEO (Generative Engine) optimization framework."
+                keywords="custom software development, website development India, SEO optimization, AEO engine, answer engine optimization, GEO engine, generative engine optimization, enterprise web applications, react development, node.js, cloud devops, anvriksh"
                 canonicalUrl="https://anvriksh.com/software-solutions"
                 structuredData={structuredData}
-                ogImage="/og-image.png"
+                ogImage="/og-image.jpg"
             />
 
             <div className="w-full max-w-7xl px-4 sm:px-6 lg:px-8 overflow-hidden">
@@ -173,8 +173,8 @@ const SoftwareSolutions: React.FC = () => {
                                 Bring your product to life
                             </div>
 
-                            <h1 className="text-[2.55rem] sm:text-5xl lg:text-[58px] font-[800] text-[#141912] tracking-[-0.045em] leading-[1.05] mb-5">
-                                Custom software<br />built to perform
+                            <h1 className="text-[2.45rem] sm:text-5xl lg:text-[56px] font-[800] text-[#141912] tracking-[-0.045em] leading-[1.05] mb-5">
+                                Custom Software &amp;<br />Web Engineering
                             </h1>
 
                             <p className="max-w-md mx-auto lg:mx-0 text-[15px] sm:text-base text-[#5C6B57] leading-relaxed mb-8">

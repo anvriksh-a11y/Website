@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { trackCTA } from '../utils/analytics';
 
 const GTMPlatformPreview: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -206,6 +207,7 @@ const GTMPlatformPreview: React.FC = () => {
         <div className="mt-10 sm:mt-12 text-center">
           <Link
             to="/platform"
+            onClick={() => trackCTA('Explore Full Platform - Home Preview', '/platform')}
             className="inline-flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#003D2B] hover:text-[#022D20] bg-white border border-[#D5E1CE] hover:border-[#003D2B] px-7 py-3 rounded-full shadow-xs hover:shadow-md transition-all hover:scale-105"
           >
             <span>Explore the Full ANVRiksh Platform</span>

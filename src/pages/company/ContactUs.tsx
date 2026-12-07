@@ -3,8 +3,17 @@ import { useLocation } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
 import SEO from '../../components/SEO';
 import Reveal from '../../components/Reveal';
-import { trackLead, trackPhoneClick } from '../../utils/analytics';
+import { trackLead, trackPhoneClick, trackWhatsAppClick } from '../../utils/analytics';
 import { COMPANY_DETAILS } from '../../constants/contact';
+
+const QUICK_TOPICS = [
+    'AI Calling Agents',
+    'Genquantaa GTM OS',
+    'Agentic AI Automation',
+    'Custom Software / Web',
+    'Cloud Data Engineering',
+    'LLM & RAG Solutions',
+];
 
 const ContactUs: React.FC = () => {
     const form = useRef<HTMLFormElement>(null);
@@ -12,6 +21,15 @@ const ContactUs: React.FC = () => {
     const presetEmail = (location.state as { email?: string } | null)?.email ?? '';
     const [loading, setLoading] = useState(false);
     const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
+    const [selectedTopic, setSelectedTopic] = useState<string>('');
+    const [messageText, setMessageText] = useState<string>('');
+
+    const handleTopicSelect = (topic: string) => {
+        setSelectedTopic(topic);
+        if (!messageText.trim() || QUICK_TOPICS.some(t => messageText.startsWith(`Interested in ${t}:`))) {
+            setMessageText(`Interested in ${topic}: Please share pricing, demo availability, and timeline.`);
+        }
+    };
 
     const sendEmail = (e: React.FormEvent) => {
         e.preventDefault();
@@ -28,8 +46,10 @@ const ContactUs: React.FC = () => {
                     console.log(result.text);
                     setLoading(false);
                     setStatus('success');
-                    trackLead('contact_form');
+                    trackLead('contact_form', { topic: selectedTopic || 'General Inquiry' });
                     if (form.current) form.current.reset();
+                    setSelectedTopic('');
+                    setMessageText('');
                 }, (error) => {
                     console.log(error.text);
                     setLoading(false);
@@ -155,6 +175,25 @@ const ContactUs: React.FC = () => {
                                 </h3>
 
                                 <div className="space-y-3.5">
+                                    {/* WhatsApp Instant Chat */}
+                                    <a
+                                        href={`https://wa.me/${COMPANY_DETAILS.primaryPhoneRaw}?text=${encodeURIComponent('Hi ANVRiksh team, I would like to discuss AI / Software solutions for our business.')}`}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        onClick={() => trackWhatsAppClick('contact_page_card')}
+                                        className="group p-4 rounded-2xl bg-[#E3EDE0]/70 hover:bg-[#D5E1CE] border border-[#B8D0AF] flex items-center gap-4 transition-all duration-300 shadow-2xs hover:shadow-xs hover:-translate-y-0.5"
+                                    >
+                                        <div className="w-11 h-11 rounded-xl bg-[#003D2B] flex items-center justify-center text-white shadow-2xs group-hover:scale-110 transition-transform">
+                                            <i className="fab fa-whatsapp text-lg" />
+                                        </div>
+                                        <div>
+                                            <div className="text-xs text-[#003D2B] font-semibold">Instant WhatsApp Response</div>
+                                            <div className="text-sm font-bold text-[#141912] group-hover:text-[#003D2B] transition-colors">
+                                                Chat Directly on WhatsApp
+                                            </div>
+                                        </div>
+                                    </a>
+
                                     {/* Email */}
                                     <a 
                                         href={`mailto:${COMPANY_DETAILS.email}`}
@@ -325,6 +364,28 @@ const ContactUs: React.FC = () => {
                                     </div>
                                 </div>
 
+                                <div className="space-y-2">
+                                    <label className="text-xs font-bold text-[#141912] uppercase tracking-wider block">
+                                        Quick Select Topic (Optional)
+                                    </label>
+                                    <div className="flex flex-wrap gap-2">
+                                        {QUICK_TOPICS.map((topic) => (
+                                            <button
+                                                key={topic}
+                                                type="button"
+                                                onClick={() => handleTopicSelect(topic)}
+                                                className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-all cursor-pointer ${
+                                                    selectedTopic === topic
+                                                        ? 'bg-[#003D2B] text-white border-[#003D2B] shadow-xs'
+                                                        : 'bg-[#F4F7EE] text-[#4E5B49] border-[#D5E1CE] hover:border-[#003D2B] hover:text-[#003D2B]'
+                                                }`}
+                                            >
+                                                {topic}
+                                            </button>
+                                        ))}
+                                    </div>
+                                </div>
+
                                 <div className="space-y-1.5">
                                     <label className="text-xs font-bold text-[#141912] uppercase tracking-wider">
                                         Project Scope &amp; Details <span className="text-red-500">*</span>
@@ -332,6 +393,8 @@ const ContactUs: React.FC = () => {
                                     <textarea
                                         name="message"
                                         required
+                                        value={messageText}
+                                        onChange={(e) => setMessageText(e.target.value)}
                                         placeholder="Describe your project, desired AI agents, or software requirements..."
                                         rows={4}
                                         className="w-full bg-[#F4F7EE] border border-[#D5E1CE] rounded-xl px-4 py-3 text-sm text-[#141912] placeholder-[#8F9E8B] focus:outline-none focus:border-[#003D2B] focus:ring-1 focus:ring-[#003D2B] transition-all resize-none"

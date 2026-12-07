@@ -51,5 +51,6 @@ ANVRiksh is an India-based deep-technology firm specializing in Sovereign Agenti
 ## Contact Information
 - **Website**: https://anvriksh.com
 - **Direct Contact**: https://anvriksh.com/company/contact-us
-- **Email**: contact@anvriksh.com
+- **Email**: info@anvriksh.com
+- **Phone**: +91 86182 93833
 - **Company Identity**: ANVRiksh Tech Solutions LLP (LLPIN: ADA-3944)

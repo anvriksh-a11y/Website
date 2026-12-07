@@ -46,10 +46,11 @@ const Home: React.FC = () => {
                 "foundingDate": "2025",
                 "foundingLocation": "Belgaum, Karnataka, India",
                 "url": "https://anvriksh.com",
-                "logo": "https://anvriksh.com/logo.png",
+                "logo": "https://anvriksh.com/title.png",
                 "sameAs": [
                     "https://www.linkedin.com/company/anvriksh/",
-                    "https://www.instagram.com/anvriksh/"
+                    "https://www.instagram.com/anvriksh/",
+                    "https://github.com/anvriksh-a11y"
                 ],
                 "knowsAbout": [
                     "Agentic AI",
@@ -105,7 +106,7 @@ const Home: React.FC = () => {
                 keywords="ANVRiksh Tech Solutions LLP, ANVRiksh, ADA-3944, Agentic AI India, Autonomous Calling Agents, Voice AI, Genquantaa GTM OS, Software Solutions, Website Building, SEO Optimization, AEO Engine, GEO Engine, Cloud Data Engineering, Microsoft Fabric, Enterprise AI Solutions, Business Process Automation, AI Company India, AI Company Karnataka"
                 canonicalUrl="https://anvriksh.com/"
                 structuredData={structuredData}
-                ogImage="/og-image.png"
+                ogImage="/og-image.jpg"
             />
             <Hero />
             <GTMPlatformPreview />

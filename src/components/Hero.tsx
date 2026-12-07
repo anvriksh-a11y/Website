@@ -1,5 +1,7 @@
 import React, { useRef, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import Reveal from './Reveal';
+import { trackCTA } from '../utils/analytics';
 
 interface ReelCard {
   id: string;
@@ -237,8 +239,9 @@ const Hero: React.FC = () => {
               </div>
 
               {/* Primary CTA Button */}
-              <a
-                href="/company/contact-us"
+              <Link
+                to="/company/contact-us"
+                onClick={() => trackCTA('Get in touch - Home Hero', '/company/contact-us')}
                 className="group relative inline-flex items-center justify-center gap-2 px-8 sm:px-10 py-3 sm:py-3.5 rounded-full font-bold text-sm sm:text-base text-white bg-[#003D2B] hover:bg-[#022D20] shadow-[0_12px_28px_rgba(0,61,43,0.32)] hover:shadow-[0_16px_36px_rgba(0,61,43,0.42)] hover:scale-105 active:scale-100 transition-all duration-300 z-10"
                 style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
               >
@@ -246,7 +249,7 @@ const Hero: React.FC = () => {
                 <span className="w-5 h-5 rounded-full bg-white/15 flex items-center justify-center text-xs group-hover:translate-x-0.5 transition-transform">
                   <i className="fas fa-arrow-right text-[11px]" />
                 </span>
-              </a>
+              </Link>
 
             </div>
 

@@ -1,7 +1,19 @@
 {
     "rewrites": [
         {
-            "source": "/((?!sitemap.xml|robots.txt|assets/|.*\\.(?:png|jpg|jpeg|gif|svg|pdf)).*)",
+            "source": "/(agentic-ai|calling-agent|platform|software-solutions|data-solutions|gen-ai|digital-marketing|privacy-policy|terms-and-conditions)",
+            "destination": "/_seo/$1.html"
+        },
+        {
+            "source": "/(company/who-we-are|company/contact-us|resources/case-studies|resources/blogs|resources/ebooks|resources/whitepaper)",
+            "destination": "/_seo/$1.html"
+        },
+        {
+            "source": "/(why-every-small-business-needs-a-website-2026|how-ai-agents-are-reshaping-small-businesses|enterprise-ai-agents-guide-2026|ai-agents-vs-traditional-chatbots|custom-software-development-roi)",
+            "destination": "/_seo/$1.html"
+        },
+        {
+            "source": "/((?!sitemap.xml|robots.txt|llms.txt|_seo/|assets/|.*\\.(?:png|jpg|jpeg|webp|gif|svg|pdf|aac|wav|md)).*)",
             "destination": "/index.html"
         }
     ]

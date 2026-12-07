@@ -1,6 +1,6 @@
-import React, { useEffect } from 'react';
+import React, { createContext, useContext, useEffect } from 'react';
 
-interface SEOProps {
+export interface SEOProps {
     title: string;
     description: string;
     keywords?: string;
@@ -12,6 +12,12 @@ interface SEOProps {
     articlePublishedTime?: string;
     articleAuthor?: string;
 }
+
+export interface SSRSEOCollector {
+    data?: SEOProps;
+}
+
+export const SSRSEOContext = createContext<SSRSEOCollector | null>(null);
 
 const SEO: React.FC<SEOProps> = ({
     title,
@@ -25,6 +31,22 @@ const SEO: React.FC<SEOProps> = ({
     articlePublishedTime,
     articleAuthor
 }) => {
+    const ssrCollector = useContext(SSRSEOContext);
+    if (ssrCollector) {
+        ssrCollector.data = {
+            title,
+            description,
+            keywords,
+            canonicalUrl,
+            structuredData,
+            ogImage,
+            ogType,
+            twitterHandle,
+            articlePublishedTime,
+            articleAuthor,
+        };
+    }
+
     useEffect(() => {
         // Update Title (avoid double branding)
         const fullTitle = title.includes('ANVRiksh') ? title : `${title} | ANVRiksh`;

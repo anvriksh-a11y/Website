@@ -1,10 +1,21 @@
-import React, { useState, useEffect } from 'react';
+import React, { createContext, useContext, useState, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import SEO from '../components/SEO';
 
-const articles: Record<string, {
+export const SSRArticleContext = createContext<Record<string, string> | null>(null);
+
+export const stripArticleSeoFooter = (text: string): string => {
+    const contentParts = text.split('## SEO Meta Title');
+    let displayContent = contentParts[0];
+    if (contentParts.length > 1) {
+        displayContent = displayContent.replace(/---\s*$/, '');
+    }
+    return displayContent;
+};
+
+export const articles: Record<string, {
     file: string;
     title: string;
     metaTitle: string;
@@ -63,8 +74,12 @@ const articles: Record<string, {
 const Article: React.FC = () => {
     const { slug } = useParams<{ slug: string }>();
     const navigate = useNavigate();
-    const [content, setContent] = useState('');
-    const [isLoading, setIsLoading] = useState(true);
+    const ssrArticles = useContext(SSRArticleContext);
+    const ssrRaw = slug && ssrArticles ? ssrArticles[slug] : undefined;
+    const initialContent = ssrRaw ? stripArticleSeoFooter(ssrRaw) : '';
+
+    const [content, setContent] = useState(initialContent);
+    const [isLoading, setIsLoading] = useState(!initialContent);
 
     const articleMeta = slug ? articles[slug] : undefined;
 
@@ -73,25 +88,21 @@ const Article: React.FC = () => {
             navigate('/resources/blogs'); // Or a 404 page
             return;
         }
+        if (initialContent) {
+            return;
+        }
 
         fetch(articleMeta.file)
             .then((res) => res.text())
             .then((text) => {
-                // Remove the meta info section at the bottom (starts with --- followed by ## SEO Meta Title)
-                const contentParts = text.split('## SEO Meta Title');
-                let displayContent = contentParts[0];
-                if (contentParts.length > 1) {
-                    // remove the trailing --- before the split
-                    displayContent = displayContent.replace(/---\s*$/, '');
-                }
-                setContent(displayContent);
+                setContent(stripArticleSeoFooter(text));
                 setIsLoading(false);
             })
             .catch((err) => {
                 console.error("Error loading markdown file", err);
                 setIsLoading(false);
             });
-    }, [articleMeta, navigate]);
+    }, [articleMeta, navigate, initialContent]);
 
     if (!articleMeta) {
         return null; // Will navigate away
@@ -118,7 +129,7 @@ const Article: React.FC = () => {
                     "name": "ANVRiksh",
                     "logo": {
                         "@type": "ImageObject",
-                        "url": "https://anvriksh.com/logo.png"
+                        "url": "https://anvriksh.com/title.png"
                     }
                 },
                 "datePublished": articleMeta.publishedDate,

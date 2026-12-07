@@ -696,12 +696,12 @@ const CallingAgent: React.FC = () => {
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       <SEO
-        title="AI Voice Generator & Autonomous Calling Agents | ANVRiksh Tech Solutions LLP"
-        description="Deploy human-like autonomous AI calling agents and broadcast-quality neural voice synthesis. Sub-second latency, multilingual support (Kannada, Hindi, Marathi, English), live DTMF, and CRM sync."
-        keywords="AI voice generator, calling agent, autonomous phone bot, voice AI India, conversational voice bot, text to speech, multilingual speech synthesis, ANVRiksh Tech Solutions LLP"
+        title="AI Calling Agents & Voice AI Platform | ANVRiksh"
+        description="Deploy human-like autonomous AI calling agents and broadcast-quality neural voice synthesis. Sub-second latency, multilingual support (Kannada, Hindi, Marathi, Gujarati, English), live DTMF, and CRM sync."
+        keywords="AI calling agent, autonomous calling agent India, AI voice generator, conversational voice bot, Voice AI Karnataka, multilingual voice AI, text to speech, ANVRiksh Tech Solutions LLP"
         canonicalUrl="https://anvriksh.com/calling-agent"
         structuredData={structuredData}
-        ogImage="/og-image.png"
+        ogImage="/og-image.jpg"
       />
 
       {/* Hidden audio element pointing to active voice sample */}
@@ -738,7 +738,7 @@ const CallingAgent: React.FC = () => {
           {/* Main Headline */}
           <Reveal variant="up" duration={700} delay={80}>
             <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-[64px] font-[800] tracking-[-0.035em] text-[#141912] max-w-4xl mx-auto leading-[1.08]">
-              Your voice, <span className="text-[#8B7355] font-serif italic font-normal">reinvented</span> by AI.
+              AI Calling Agents &amp; <span className="text-[#8B7355] font-serif italic font-normal">Voice AI</span>, reinvented.
             </h1>
           </Reveal>
 

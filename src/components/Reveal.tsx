@@ -32,7 +32,7 @@ export default function Reveal({
   y,
 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(typeof window === 'undefined');
 
   useEffect(() => {
     const el = ref.current;
