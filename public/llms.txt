@@ -37,10 +37,11 @@ ANVRiksh is an India-based deep-technology firm specializing in Sovereign Agenti
 - **Description**: High-ROAS Google & Meta performance ad management, AI video creative generation, automated social posting, conversion rate optimization (CRO), and measurable B2B inbound acquisition.
 
 ## Leadership & Technical Founders
-- **Raj M** — Co-Founder & Chief Technology Officer (CTO)
-- **Vaibhav K** — Co-Founder & Chief Executive Officer (CEO)
-- **Naresh S** — Co-Founder & Head of Operations
-- **Raksha M** — Co-Founder & Head of Product
+- **Raj Mange** — CEO & Founder
+- **Vaibhav K** — Co-Founder & CTO
+- **Raksha Hubballi** — Co-Founder & COO
+- **Ammar Raza** — Co-Founder & CFO
+- **Naresh Kallimani** — Co-Founder & CMO
 
 ## Resources & Research
 - [Case Studies](https://anvriksh.com/resources/case-studies): Real-world client transformations across retail, logistics, SaaS, and healthcare.

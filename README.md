@@ -1,73 +1,31 @@
-# React + TypeScript + Vite
+# ANVRiksh Tech Solutions LLP
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Official web platform for **[ANVRiksh Tech Solutions LLP](https://anvriksh.com)** (`LLPIN: ADA-3944`) — Sovereign Agentic AI, Autonomous Calling Agents, **Genquantaa GTM OS**, Cloud Data Engineering, and Enterprise Custom Software.
 
-Currently, two official plugins are available:
+## Products & Core Solutions
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **[Genquantaa GTM OS](https://anvriksh.com/platform)** — 24 modular AI agents orchestrating lead discovery, enrichment, multichannel outreach (Email, WhatsApp, LinkedIn, SMS, AI Voice), and revenue analytics.
+- **[AI Calling Agents & Voice AI](https://anvriksh.com/calling-agent)** — Sub-second multilingual conversational voice agents supporting Kannada, Hindi, Marathi, Gujarati, and English with live DTMF and CRM sync.
+- **[Agentic AI Systems](https://anvriksh.com/agentic-ai)** — Multi-agent automation swarms with deterministic tool execution, LangGraph/CrewAI orchestration, and human-in-the-loop governance.
+- **[Cloud Data Engineering](https://anvriksh.com/data-solutions)** — Microsoft Fabric, Azure Databricks Lakehouse, Medallion Architecture, and streaming PySpark ETL pipelines.
+- **[Custom Software & Web Engineering](https://anvriksh.com/software-solutions)** — Full-stack React, TypeScript, Node.js, Python applications with built-in technical SEO, AEO, and GEO optimization.
+- **[Generative AI & LLM Services](https://anvriksh.com/gen-ai)** — Enterprise Multi-Agent RAG pipelines, domain LLM fine-tuning, and sovereign private cloud AI deployments.
+- **[AI Digital Marketing](https://anvriksh.com/digital-marketing)** — Performance marketing, CRO, and AI-driven B2B customer acquisition.
 
-## React Compiler
+## Resources
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Case Studies](https://anvriksh.com/resources/case-studies)
+- [Blogs & Technical Playbooks](https://anvriksh.com/resources/blogs)
+- [Whitepaper: Enterprise Agentic AI 2026](https://anvriksh.com/resources/whitepaper)
+- [About ANVRiksh](https://anvriksh.com/company/who-we-are)
+- [Contact Us](https://anvriksh.com/company/contact-us)
 
-## Expanding the ESLint configuration
+## Development
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+`npm run build` runs TypeScript checking, Vite client bundle code-splitting, SSR compilation, and static SEO HTML pre-rendering for all 21 routes (`dist/index.html` and `dist/_seo/*.html`).
