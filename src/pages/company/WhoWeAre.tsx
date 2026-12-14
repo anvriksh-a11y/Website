@@ -414,9 +414,17 @@ export const WhoWeAre: React.FC = () => {
                 </div>
 
                 <div className="mt-8 pt-5 border-t border-[#D5E1CE] flex flex-wrap items-center justify-between gap-3 text-xs">
-                  <span className="font-mono text-[#4E5B49]">
-                    Government of India MCA LLPIN: <strong className="text-[#003D2B]">ADA-3944</strong>
-                  </span>
+                  <a
+                    href="https://www.mca.gov.in/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Verify LLPIN ADA-3944 on Government of India Ministry of Corporate Affairs (MCA) Portal"
+                    className="font-mono text-[#4E5B49] hover:text-[#003D2B] transition-colors inline-flex items-center gap-1.5"
+                  >
+                    <span>Government of India MCA LLPIN:</span>
+                    <strong className="text-[#003D2B] underline decoration-[#003D2B]/40 underline-offset-2">ADA-3944</strong>
+                    <i className="fas fa-arrow-up-right-from-square text-[10px] text-[#003D2B]" />
+                  </a>
                   <Link 
                     to="/company/contact-us"
                     className="inline-flex items-center gap-1 font-bold text-[#003D2B] hover:underline"

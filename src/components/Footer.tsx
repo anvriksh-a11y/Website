@@ -48,6 +48,7 @@ const Footer: React.FC = () => {
                   { href: 'https://www.linkedin.com/company/anvriksh/', label: 'LinkedIn', icon: 'fab fa-linkedin-in' },
                   { href: 'https://wa.me/918618293833', label: 'WhatsApp', icon: 'fab fa-whatsapp', wa: true },
                   { href: 'https://www.instagram.com/anvriksh/', label: 'Instagram', icon: 'fab fa-instagram' },
+                  { href: 'https://www.producthunt.com/products/genquantaa-gtm-os', label: 'Product Hunt', icon: 'fab fa-product-hunt' },
                 ].map((s) => (
                   <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}
                     onClick={() => s.wa && trackWhatsAppClick('footer')}
@@ -118,7 +119,18 @@ const Footer: React.FC = () => {
           </div>
 
           <div className="pt-7 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-xs text-[#A7C2B2] gap-4">
-            <p>&copy; 2026 ANVRiksh Tech Solutions LLP. All rights reserved. • LLPIN: ADA-3944</p>
+            <p>
+              &copy; 2026 ANVRiksh Tech Solutions LLP. All rights reserved. •{' '}
+              <a
+                href="https://www.mca.gov.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Verify ANVRiksh Tech Solutions LLP (LLPIN: ADA-3944) on Ministry of Corporate Affairs (MCA)"
+                className="hover:text-white underline decoration-[#A7C2B2]/40 underline-offset-2 transition-colors"
+              >
+                MCA LLPIN: ADA-3944
+              </a>
+            </p>
             <div className="flex flex-wrap items-center gap-4 sm:gap-6">
               <Link to="/company/who-we-are" className="hover:text-white transition-colors">About Us</Link>
               <Link to="/company/contact-us" className="hover:text-white transition-colors">Contact</Link>

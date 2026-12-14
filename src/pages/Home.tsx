@@ -46,7 +46,8 @@ const Home: React.FC = () => {
                 "sameAs": [
                     "https://www.linkedin.com/company/anvriksh/",
                     "https://www.instagram.com/anvriksh/",
-                    "https://github.com/anvriksh-a11y"
+                    "https://github.com/anvriksh-a11y",
+                    "https://www.producthunt.com/products/genquantaa-gtm-os"
                 ],
                 "knowsAbout": [
                     "Agentic AI",

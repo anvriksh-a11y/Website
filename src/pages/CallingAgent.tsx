@@ -732,7 +732,7 @@ const CallingAgent: React.FC = () => {
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E3EDE0] border border-[#D5E1CE] shadow-xs mb-5 transition-transform duration-300 hover:scale-105 cursor-default">
               <span className="w-1.5 h-1.5 rounded-full bg-[#003D2B] animate-pulse" />
               <span className="text-xs sm:text-[13px] font-bold text-[#003D2B] tracking-tight">
-                We're live on productHunt &bull; Voice AI &amp; Autonomous Calling
+                Enterprise Voice AI &bull; Autonomous Calling Agents
               </span>
             </div>
           </Reveal>
