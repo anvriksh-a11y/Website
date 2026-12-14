@@ -1,124 +1,274 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import SEO from '../../components/SEO';
+import Reveal from '../../components/Reveal';
+import KeyTakeaways from '../../components/KeyTakeaways';
 import { trackDownload, trackLead } from '../../utils/analytics';
 
+const CHAPTERS = [
+  {
+    num: '01',
+    title: 'From Generative AI Prompts to Autonomous Agentic Systems',
+    summary:
+      'Why static chat interfaces stall in production workflows and how goal-driven Agentic AI breaks complex business objectives into verifiable steps.',
+    link: { label: 'Explore Agentic AI Swarms', to: '/agentic-ai' },
+  },
+  {
+    num: '02',
+    title: 'Cognitive Architectures: Memory, Planning & Tool Execution',
+    summary:
+      'Learn how production agents combine short-term state graphs, permissioned vector memory (RAG), and deterministic tool-calling APIs without hallucinating actions.',
+    link: { label: 'See Custom LLM & RAG Stack', to: '/gen-ai' },
+  },
+  {
+    num: '03',
+    title: 'Multi-Agent Orchestration & Human-in-the-Loop Guardrails',
+    summary:
+      'Design patterns for Coordinator-Worker agent swarms, confidence thresholds, audit trails, and escalation policies across CRM, ERP, and voice workflows.',
+    link: { label: 'View Genquantaa GTM OS', to: '/platform' },
+  },
+  {
+    num: '04',
+    title: 'Cost Optimization with sLLMs & Quantized Inference',
+    summary:
+      'How to slash token bills by 40%–65% by pairing frontier reasoning models with compact Small Language Models (sLLMs) running inside your own private VPC.',
+    link: { label: 'Read Custom LLM Optimization', to: '/gen-ai' },
+  },
+  {
+    num: '05',
+    title: 'Enterprise ROI Playbook & 90-Day Deployment Blueprint',
+    summary:
+      'Real-world metrics covering inbound/outbound AI Voice Agents, autonomous GTM outreach, and SLA benchmarks across sales, support, and internal operations.',
+    link: { label: 'Try AI Calling Agents', to: '/calling-agent' },
+  },
+];
+
+const EBOOK_FAQS = [
+  {
+    q: 'What does the ANVRiksh Agentic AI Ebook cover?',
+    a: 'The free guide covers the transition from basic chatbots to autonomous multi-agent systems, cognitive planning loops, tool calling, private RAG memory, sLLM cost optimization, and an enterprise 90-day rollout blueprint.',
+  },
+  {
+    q: 'Is the Agentic AI Ebook completely free to read and download?',
+    a: 'Yes. You can read the complete chapters directly on this page using the embedded viewer or download the full PDF copy immediately without gated forms.',
+  },
+  {
+    q: 'Who should read this Agentic AI guide?',
+    a: 'Founders, CTOs, product leaders, AI engineers, and operations teams evaluating how to deploy reliable AI agents across customer support, voice calling, software automation, and internal knowledge workflows.',
+  },
+];
+
 const Ebooks: React.FC = () => {
-    const pdfUrl = "/Ebook-Agentic-AI.pdf";
+  const pdfUrl = '/Ebook-Agentic-AI.pdf';
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-    const structuredData = {
-        "@context": "https://schema.org",
-        "@type": "Book",
-        "name": "Agentic AI: The Future is Autonomous",
-        "author": {
-            "@type": "Organization",
-            "name": "ANVRiksh Tech Solutions LLP"
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Book',
+        name: 'Agentic AI: The Future is Autonomous',
+        bookFormat: 'https://schema.org/EBook',
+        isAccessibleForFree: true,
+        author: {
+          '@type': 'Organization',
+          name: 'ANVRiksh Tech Solutions LLP',
+          identifier: 'ADA-3944',
+          url: 'https://anvriksh.com',
         },
-        "url": "https://anvriksh.com/resources/ebooks",
-        "image": "https://anvriksh.com/ebook-cover-agentic-ai.png",
-        "description": "A comprehensive guide to Agentic AI, covering autonomous enterprise agents, cognitive architectures, and the future of workflow automation.",
-        "inLanguage": "en-US",
-        "publisher": {
-            "@type": "Organization",
-            "name": "ANVRiksh Tech Solutions LLP",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://anvriksh.com/logo.png"
-            }
+        url: 'https://anvriksh.com/resources/ebooks',
+        image: 'https://anvriksh.com/og-image.jpg',
+        description:
+          'Comprehensive enterprise guide to Agentic AI covering autonomous agent swarms, cognitive architectures, private RAG memory, sLLMs, and production ROI.',
+        inLanguage: 'en-US',
+        publisher: {
+          '@type': 'Organization',
+          name: 'ANVRiksh Tech Solutions LLP',
+          logo: {
+            '@type': 'ImageObject',
+            url: 'https://anvriksh.com/title.png',
+          },
         },
-        "datePublished": "2024-11-01",
-        "genre": "Technology, Artificial Intelligence, Business Automation",
-        "keywords": "Agentic AI, Autonomous Agents, Enterprise AI, LLMs, Cognitive Computing"
-    };
+        datePublished: '2024-11-01',
+        dateModified: '2026-12-14',
+        genre: 'Technology, Artificial Intelligence, Business Automation',
+        keywords: 'Agentic AI, Autonomous Agents, Enterprise AI, LLMs, sLLM, Private RAG',
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD',
+          availability: 'https://schema.org/InStock',
+        },
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: EBOOK_FAQS.map((faq) => ({
+          '@type': 'Question',
+          name: faq.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.a,
+          },
+        })),
+      },
+    ],
+  };
 
-    return (
-        <div className="min-h-screen pt-32 pb-20 bg-gray-950 text-white relative overflow-hidden">
-            {/* Background Gradients */}
-            <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
-                <div className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-indigo-600/20 rounded-full blur-[120px]" />
-                <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-purple-600/20 rounded-full blur-[120px]" />
+  return (
+    <div
+      className="min-h-screen pt-28 sm:pt-36 pb-20 sm:pb-24 bg-[#F4F7EE] text-[#141912] relative overflow-hidden"
+      style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
+    >
+      <SEO
+        title="Agentic AI Ebook [Free Enterprise Guide 2026] | ANVRiksh"
+        description="Read and download the free Agentic AI Ebook by ANVRiksh Tech Solutions LLP. Learn autonomous multi-agent architectures, tool calling, private RAG, sLLMs, and enterprise ROI."
+        keywords="Agentic AI Ebook, Autonomous AI Agents Guide PDF, Enterprise Agentic AI Architecture, Multi-Agent Workflows, ANVRiksh Tech Solutions LLP"
+        canonicalUrl="https://anvriksh.com/resources/ebooks"
+        ogImage="/og-image.jpg"
+        structuredData={structuredData}
+      />
+
+      <div className="container mx-auto px-5 max-w-6xl relative z-10">
+        <Reveal variant="up" duration={700}>
+          <div className="text-center max-w-4xl mx-auto mb-12">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-[#E3EDE0] border border-[#D3E2CF] rounded-full text-[#003D2B] text-xs font-bold mb-5">
+              <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse" />
+              <span>Free Technical Ebook • 2026 Edition</span>
             </div>
 
-            <div className="container mx-auto px-5 relative z-10">
-                <SEO
-                    title="Agentic AI Ebook [Free Guide 2026] | ANVRiksh"
-                    description="Download the #1 trending guide on Agentic AI. Learn how autonomous agents, cognitive architectures, and LLMs are revolutionizing enterprise workflows. Free PDF."
-                    keywords="Agentic AI, Autonomous Agents, AI Agents, Enterprise Automation, Cognitive AI, LLM Agents, AI Ebook, Future of Work, Business Intelligence, Agentic Frameworks"
-                    canonicalUrl="https://anvriksh.com/resources/ebooks"
-                    structuredData={structuredData}
-                />
+            <h1 className="text-3xl sm:text-5xl md:text-6xl font-[800] leading-[1.08] mb-5 text-[#141912] tracking-[-0.035em]">
+              Agentic AI:{' '}
+              <span className="text-[#003D2B]">The Future is Autonomous</span>
+            </h1>
 
-                <div className="max-w-6xl mx-auto">
-                    <div className="text-center mb-10">
-                        <div className="inline-block px-3 py-1 mb-4 text-xs font-medium tracking-wider text-indigo-400 uppercase bg-indigo-500/10 rounded-full border border-indigo-500/20">
-                            Trending Resource 🚀
-                        </div>
-                        <h1 className="text-4xl md:text-6xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-indigo-200 to-gray-400 mb-6">
-                            Agentic AI: The Future is Autonomous
-                        </h1>
-                        <p className="text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed mb-6">
-                            Discover why <strong>Agentic AI</strong> is the biggest trend in technology. Master the strategies to build self-governing, intelligent systems for your enterprise.
-                        </p>
-                        <a
-                            href={pdfUrl}
-                            download="ANVRiksh-Agentic-AI-Ebook.pdf"
-                            onClick={() => {
-                                trackDownload('ANVRiksh-Agentic-AI-Ebook.pdf', 'pdf');
-                                trackLead('ebook_download', { resource: 'Agentic AI Ebook' });
-                            }}
-                            className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-500 transition-all shadow-lg hover:shadow-indigo-500/25 active:scale-95"
-                        >
-                            <i className="fas fa-file-arrow-down" />
-                            <span>Download Free Ebook (PDF)</span>
-                        </a>
-                    </div>
+            <p className="text-base sm:text-lg text-[#4E5B49] max-w-3xl mx-auto leading-relaxed mb-8">
+              Discover why <strong className="text-[#141912]">Agentic AI</strong> replaces brittle prompt chains with autonomous, tool-using agents. Master the system architectures engineering teams use to automate sales, voice operations, and internal knowledge workflows.
+            </p>
 
-                    {/* PDF Viewer Container */}
-                    <div className="w-full h-[85vh] bg-gray-900 rounded-2xl border border-white/10 shadow-2xl overflow-hidden relative mb-20">
-                        <iframe
-                            src={`${pdfUrl}#toolbar=0&view=FitH`}
-                            className="w-full h-full"
-                            title="Agentic AI Ebook PDF"
-                        />
-                        <div className="absolute inset-0 flex items-center justify-center bg-gray-900 -z-10">
-                            <p className="text-gray-400">Loading PDF Viewer...</p>
-                        </div>
-                    </div>
+            <div className="flex flex-wrap items-center justify-center gap-4">
+              <a
+                href={pdfUrl}
+                download="ANVRiksh-Agentic-AI-Ebook.pdf"
+                onClick={() => {
+                  trackDownload('ANVRiksh-Agentic-AI-Ebook.pdf', 'pdf');
+                  trackLead('ebook_download', { resource: 'Agentic AI Ebook' });
+                }}
+                className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-sm font-bold text-white bg-[#003D2B] hover:bg-[#022D20] shadow-[0_10px_24px_rgba(0,61,43,0.24)] hover:scale-105 active:scale-95 transition-all"
+              >
+                <i className="fas fa-file-arrow-down" />
+                <span>Download Free Ebook (PDF)</span>
+              </a>
+              <Link
+                to="/company/contact-us"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-bold text-[#141912] bg-white hover:bg-[#EAEFE5] border border-[#D5E1CE] shadow-xs transition-all"
+              >
+                <span>Talk to an AI Architect</span>
+                <i className="fas fa-arrow-right text-xs text-[#003D2B]" />
+              </Link>
+            </div>
+          </div>
+        </Reveal>
 
-                    {/* SEO Content Section - Crucial for Indexing */}
-                    <div className="grid md:grid-cols-2 gap-12 items-start max-w-5xl mx-auto">
-                        <div>
-                            <h2 className="text-2xl font-bold text-white mb-6">What's Inside This Guide?</h2>
-                            <ul className="space-y-4">
-                                {[
-                                    "The Evolution from Generative AI to Agentic AI",
-                                    "Core Architectures of Autonomous Agents",
-                                    "Implementing Multi-Agent Workflows in Enterprise",
-                                    "Memory, Planning, and Tool Use in LLMs",
-                                    "Real-world Case Studies & ROI Analysis"
-                                ].map((item, index) => (
-                                    <li key={index} className="flex items-start gap-3 text-gray-300">
-                                        <i className="fas fa-check-circle text-indigo-500 mt-1"></i>
-                                        <span>{item}</span>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-                        <div>
-                            <h2 className="text-2xl font-bold text-white mb-6">Why Agentic AI Matters Now</h2>
-                            <div className="prose prose-invert text-gray-400">
-                                <p className="mb-4">
-                                    We are witnessing a paradigm shift. While Generative AI creates content, <strong>Agentic AI</strong> takes action. It is the key to unlocking true automation where software doesn't just assist—it performs.
-                                </p>
-                                <p>
-                                    This ebook provides the technical and strategic roadmap for leaders and developers looking to stay ahead of the curve in the era of <strong>autonomous enterprise operations</strong>.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
+        {/* Key Takeaways for AIO / AEO */}
+        <KeyTakeaways
+          takeaways={[
+            'Agentic AI shifts software from passive text generation to autonomous planning, tool execution, and state verification.',
+            'Combining Small Language Models (sLLMs) with Private RAG cuts latency below 200ms and reduces API token bills by up to 65%.',
+            'Production multi-agent workflows use deterministic guardrails, RBAC access controls, and human-in-the-loop escalation.',
+          ]}
+        />
+
+        {/* Embedded Interactive PDF Reader */}
+        <Reveal variant="up" className="my-12">
+          <div className="w-full h-[78vh] bg-white rounded-[28px] border border-[#D5E1CE] shadow-[0_16px_44px_rgba(0,61,43,0.08)] overflow-hidden relative">
+            <iframe
+              src={`${pdfUrl}#toolbar=0&view=FitH`}
+              className="w-full h-full"
+              title="Agentic AI Ebook PDF"
+            />
+            <div className="absolute inset-0 flex items-center justify-center bg-[#F4F7EE] -z-10">
+              <p className="text-[#4E5B49] font-medium">Loading PDF Viewer...</p>
+            </div>
+          </div>
+        </Reveal>
+
+        {/* Detailed Chapter Breakdown */}
+        <section className="py-10">
+          <Reveal variant="up" className="text-center max-w-3xl mx-auto mb-10">
+            <h2 className="text-2xl sm:text-4xl font-[800] text-[#141912] tracking-[-0.03em] mb-3">
+              What&apos;s Inside This <span className="text-[#003D2B]">Agentic AI Guide</span>
+            </h2>
+            <p className="text-sm sm:text-base text-[#4E5B49]">
+              Five concise chapters bridging executive strategy, LLM/sLLM optimization, and production software architecture.
+            </p>
+          </Reveal>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {CHAPTERS.map((ch) => (
+              <Reveal key={ch.num} variant="up">
+                <div className="h-full bg-white border border-[#D5E1CE] rounded-[24px] p-7 shadow-xs hover:shadow-md hover:border-[#003D2B]/40 transition-all flex flex-col justify-between">
+                  <div>
+                    <span className="inline-block px-3 py-1 rounded-full bg-[#E3EDE0] border border-[#D3E2CF] text-[10px] font-bold text-[#003D2B] mb-4">
+                      CHAPTER {ch.num}
+                    </span>
+                    <h3 className="text-lg font-[800] text-[#141912] tracking-tight mb-2.5">{ch.title}</h3>
+                    <p className="text-sm text-[#4E5B49] leading-relaxed mb-5">{ch.summary}</p>
+                  </div>
+                  <Link
+                    to={ch.link.to}
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#003D2B] hover:underline mt-auto"
+                  >
+                    <span>{ch.link.label}</span>
+                    <i className="fas fa-arrow-right text-[10px]" />
+                  </Link>
                 </div>
-            </div>
-        </div>
-    );
+              </Reveal>
+            ))}
+          </div>
+        </section>
+
+        {/* Ebook FAQ */}
+        <section className="mt-14 max-w-4xl mx-auto">
+          <h2 className="text-2xl sm:text-3xl font-[800] text-[#141912] tracking-[-0.03em] text-center mb-8">
+            Frequently Asked <span className="text-[#003D2B]">Questions</span>
+          </h2>
+          <div className="space-y-4">
+            {EBOOK_FAQS.map((faq, idx) => (
+              <div
+                key={idx}
+                className="bg-white border border-[#D5E1CE] rounded-[20px] overflow-hidden shadow-xs"
+              >
+                <button
+                  type="button"
+                  aria-expanded={openFaq === idx}
+                  onClick={() => setOpenFaq(openFaq === idx ? null : idx)}
+                  className="w-full px-6 py-5 text-left flex justify-between items-center gap-4 cursor-pointer"
+                >
+                  <span className="font-[800] text-[15px] sm:text-base text-[#141912]">{faq.q}</span>
+                  <span
+                    className={`shrink-0 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 ${
+                      openFaq === idx ? 'bg-[#003D2B] text-white rotate-180' : 'bg-[#E3EDE0] text-[#2D452C]'
+                    }`}
+                  >
+                    <i className="fas fa-chevron-down text-xs" />
+                  </span>
+                </button>
+                <div
+                  className={`px-6 overflow-hidden transition-all duration-300 ease-in-out ${
+                    openFaq === idx ? 'max-h-72 pb-5' : 'max-h-0'
+                  }`}
+                >
+                  <p className="text-[#4E5B49] leading-relaxed text-sm sm:text-[15px] border-t border-[#EAEFE5] pt-4">
+                    {faq.a}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      </div>
+    </div>
+  );
 };
 
 export default Ebooks;

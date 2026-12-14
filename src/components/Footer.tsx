@@ -88,6 +88,8 @@ const Footer: React.FC = () => {
                 <li><Link to="/platform" className="text-[#A7C2B2] hover:text-white transition-colors">Lead Discovery &amp; ICP</Link></li>
                 <li><Link to="/resources/case-studies" className="text-[#A7C2B2] hover:text-white transition-colors">Case Studies</Link></li>
                 <li><Link to="/resources/blogs" className="text-[#A7C2B2] hover:text-white transition-colors">Blogs &amp; Insights</Link></li>
+                <li><Link to="/resources/ebooks" className="text-[#A7C2B2] hover:text-white transition-colors">Agentic AI Ebook</Link></li>
+                <li><Link to="/resources/whitepaper" className="text-[#A7C2B2] hover:text-white transition-colors">Whitepapers</Link></li>
               </ul>
             </div>
 

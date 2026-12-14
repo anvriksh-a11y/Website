@@ -201,7 +201,30 @@ const Article: React.FC = () => {
                             </ReactMarkdown>
                         </article>
 
-                        <div className="mt-14 pt-8 border-t border-[#E8F0E4] flex flex-wrap items-center justify-between gap-4">
+                        <div className="mt-10 p-5 rounded-2xl bg-[#F4F7EE] border border-[#D5E1CE]">
+                            <div className="text-[11px] font-bold uppercase tracking-wider text-[#003D2B] mb-3">
+                                Explore Related Solutions &amp; Guides
+                            </div>
+                            <div className="flex flex-wrap gap-2">
+                                <Link to="/agentic-ai" className="px-3.5 py-1.5 rounded-full bg-white border border-[#D5E1CE] text-xs font-bold text-[#141912] hover:border-[#003D2B] hover:text-[#003D2B] transition-colors">
+                                    Agentic AI Swarms
+                                </Link>
+                                <Link to="/gen-ai" className="px-3.5 py-1.5 rounded-full bg-white border border-[#D5E1CE] text-xs font-bold text-[#141912] hover:border-[#003D2B] hover:text-[#003D2B] transition-colors">
+                                    Custom LLMs, sLLMs &amp; RAG
+                                </Link>
+                                <Link to="/calling-agent" className="px-3.5 py-1.5 rounded-full bg-white border border-[#D5E1CE] text-xs font-bold text-[#141912] hover:border-[#003D2B] hover:text-[#003D2B] transition-colors">
+                                    AI Calling Agents
+                                </Link>
+                                <Link to="/software-solutions" className="px-3.5 py-1.5 rounded-full bg-white border border-[#D5E1CE] text-xs font-bold text-[#141912] hover:border-[#003D2B] hover:text-[#003D2B] transition-colors">
+                                    Custom Software &amp; Web
+                                </Link>
+                                <Link to="/resources/ebooks" className="px-3.5 py-1.5 rounded-full bg-white border border-[#D5E1CE] text-xs font-bold text-[#141912] hover:border-[#003D2B] hover:text-[#003D2B] transition-colors">
+                                    Free Agentic AI Ebook
+                                </Link>
+                            </div>
+                        </div>
+
+                        <div className="mt-10 pt-8 border-t border-[#E8F0E4] flex flex-wrap items-center justify-between gap-4">
                             <Link 
                                 to="/resources/blogs" 
                                 className="inline-flex items-center gap-2 text-sm font-bold text-[#003D2B] hover:text-[#004D36]"
