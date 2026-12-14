@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import Reveal from '../../Reveal';
 import { trackCTA } from '../../../utils/analytics';
+import GTMDemoVideo from '../../GTMDemoVideo';
 
 export const GTMOSHero: React.FC = () => {
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
@@ -243,14 +244,9 @@ export const GTMOSHero: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Screen Viewport with Animated Video / Motion Flow of GTM in Action */}
-                <div className="relative bg-[#0F1713] overflow-hidden">
-                  <img
-                    src="/lead_discovery_flow.webp"
-                    alt="ANVRiksh Genquantaa GTM OS Autonomous Lead Discovery and Outreach Flow"
-                    className="w-full h-auto block object-contain"
-                    loading="eager"
-                  />
+                {/* Screen Viewport with Autoplay Zero-Latency Product Demo Video */}
+                <div className="relative bg-[#0F1713] overflow-hidden aspect-video">
+                  <GTMDemoVideo ariaLabel="ANVRiksh Genquantaa GTM OS Product Demo Walkthrough" />
 
                   {/* —————————— FLOATING BOTTOM AI PROMPT CAPSULE —————————— */}
                   <div className="absolute bottom-3 sm:bottom-6 left-1/2 -translate-x-1/2 w-[92%] sm:w-[560px] z-30 pointer-events-auto">

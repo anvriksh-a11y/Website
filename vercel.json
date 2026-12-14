@@ -13,7 +13,7 @@
             "destination": "/_seo/$1.html"
         },
         {
-            "source": "/((?!sitemap.xml|robots.txt|llms.txt|_seo/|assets/|.*\\.(?:png|jpg|jpeg|webp|gif|svg|pdf|aac|wav|md)).*)",
+            "source": "/((?!sitemap.xml|robots.txt|llms.txt|_seo/|assets/|.*\\.(?:png|jpg|jpeg|webp|gif|svg|pdf|aac|wav|mp4|md)).*)",
             "destination": "/index.html"
         }
     ]

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { trackCTA } from '../utils/analytics';
+import GTMDemoVideo from './GTMDemoVideo';
 
 const GTMPlatformPreview: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -154,14 +155,9 @@ const GTMPlatformPreview: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Screen Viewport with Animated WebP */}
-                <div className="relative bg-[#0F1713] overflow-hidden">
-                  <img
-                    src="/lead_discovery_flow.webp"
-                    alt="ANVRiksh Autonomous Lead Discovery and GTM Flow"
-                    className="w-full h-auto block object-contain"
-                    loading="eager"
-                  />
+                {/* Screen Viewport with Autoplay Zero-Latency Product Demo Video */}
+                <div className="relative bg-[#0F1713] overflow-hidden aspect-video">
+                  <GTMDemoVideo ariaLabel="ANVRiksh Autonomous Lead Discovery and GTM Flow" />
 
                   {/* —————————— FLOATING BOTTOM AI PROMPT CAPSULE —————————— */}
                   <div className="absolute bottom-3 sm:bottom-6 left-1/2 -translate-x-1/2 w-[92%] sm:w-[540px] z-30 pointer-events-auto">
