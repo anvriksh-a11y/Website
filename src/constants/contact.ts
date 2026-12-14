@@ -16,16 +16,16 @@ export const COMPANY_DETAILS = {
     secondaryPhone: "+91 9980113561",
     secondaryPhoneRaw: "919980113561",
     address: {
-        street: "H.No.5, Block No 17/A, RajeevGandhiHousingColony, Belgaum Fort",
+        street: "H.No.5, Block No 17/A, RajeevGandhiHousingColony, Belgaum Fort, Belgaum, Belgaum",
         city: "Belgaum",
         state: "Karnataka",
         postalCode: "590016",
         country: "India",
         countryCode: "IN",
         line1: "H.No.5, Block No 17/A, RajeevGandhiHousingColony,",
-        line2: "Belgaum Fort, Belgaum - 590016,",
+        line2: "Belgaum Fort, Belgaum, Belgaum, Belgaum- 590016,",
         line3: "Karnataka, India",
-        formatted: "H.No.5, Block No 17/A, RajeevGandhiHousingColony, Belgaum Fort, Belgaum - 590016, Karnataka, India",
+        formatted: "H.No.5, Block No 17/A, RajeevGandhiHousingColony, Belgaum Fort, Belgaum, Belgaum, Belgaum- 590016, Karnataka, India",
         mapUrl: "https://www.google.com/maps/search/?api=1&query=Rajeev+Gandhi+Housing+Colony+Belgaum+Fort+Belgaum+Karnataka+590016"
     },
     socialLinks: {

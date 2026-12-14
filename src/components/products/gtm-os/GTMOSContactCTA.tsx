@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import emailjs from '@emailjs/browser';
-import { trackLead } from '../../../utils/analytics';
+import { trackLead, trackCTA } from '../../../utils/analytics';
 import { COMPANY_DETAILS } from '../../../constants/contact';
 import { 
   Send, 
@@ -150,6 +150,34 @@ export const GTMOSContactCTA: React.FC = () => {
                 </button>
                 <span>•</span>
                 <span>Response within 1 business day</span>
+              </div>
+
+              {/* Official Product Hunt Badge */}
+              <div className="pt-2">
+                <div className="rounded-2xl border border-[#D5E1CE] bg-[#FAFBF7] p-4 max-w-md shadow-2xs flex items-center justify-between gap-3">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <img
+                      src="https://ph-files.imgix.net/7a12acfa-4c98-4431-bab1-791e18663bef.webp?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&h=80&w=80"
+                      alt="Genquantaa GTM OS on Product Hunt"
+                      className="w-12 h-12 rounded-xl object-cover shrink-0 border border-[#D5E1CE]"
+                      loading="lazy"
+                    />
+                    <div className="min-w-0">
+                      <div className="text-sm font-bold text-[#141912] truncate">Genquantaa GTM OS</div>
+                      <div className="text-xs text-[#4E5B49] truncate">Featured on Product Hunt</div>
+                    </div>
+                  </div>
+                  <a
+                    href="https://www.producthunt.com/products/genquantaa-gtm-os?embed=true&utm_source=embed&utm_medium=post_embed"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackCTA('Product Hunt Badge - GTMOS Contact', 'https://www.producthunt.com/products/genquantaa-gtm-os')}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#FF6154] hover:bg-[#E85245] text-white text-xs font-bold whitespace-nowrap transition-colors shrink-0 shadow-xs"
+                  >
+                    <span>Product Hunt</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </a>
+                </div>
               </div>
 
             </div>

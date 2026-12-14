@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/Reveal';
 import Counter from '../components/Counter';
+import KeyTakeaways from '../components/KeyTakeaways';
 import { trackCTA } from '../utils/analytics';
 
 const softwareHeroSphereDots = Array.from({ length: 41 }, (_, row) => {
@@ -102,31 +103,6 @@ const SoftwareSolutions: React.FC = () => {
         }
     ];
 
-    const structuredData = {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "Custom Software Development & Web Engineering",
-        "provider": {
-            "@type": "Organization",
-            "name": "ANVRiksh Tech Solutions LLP",
-            "url": "https://anvriksh.com"
-        },
-        "description": "Enterprise-grade custom software engineering, modern web applications, scalable cloud infrastructure, and AI integration.",
-        "areaServed": "Global",
-        "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Software Development & Growth Services",
-            "itemListElement": [
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Web Application & SaaS Development" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Enterprise Software Engineering & Microservices" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud DevOps & AWS/Azure Architecture" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO Optimization & Search Rank Acceleration" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AEO Engine - Answer Engine Optimization (ChatGPT & Perplexity)" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "GEO Engine - Generative Engine Optimization" } }
-            ]
-        }
-    };
-
     const faqs = [
         {
             q: "How does ANVRiksh approach custom software development?",
@@ -149,6 +125,46 @@ const SoftwareSolutions: React.FC = () => {
             a: "Every project includes a 30 to 90-day complimentary post-launch warranty with dedicated bug fixes and performance monitoring. We also provide ongoing retainers for continuous feature velocity, security patches, and cloud optimization."
         }
     ];
+
+    const structuredData = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Service",
+                "name": "Custom Software Development & Web Engineering",
+                "provider": {
+                    "@type": "Organization",
+                    "name": "ANVRiksh Tech Solutions LLP",
+                    "url": "https://anvriksh.com"
+                },
+                "description": "Enterprise-grade custom software engineering, modern web applications, scalable cloud infrastructure, and AI integration.",
+                "areaServed": "Global",
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Software Development & Growth Services",
+                    "itemListElement": [
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Web Application & SaaS Development" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Enterprise Software Engineering & Microservices" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud DevOps & AWS/Azure Architecture" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO Optimization & Search Rank Acceleration" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AEO Engine - Answer Engine Optimization (ChatGPT & Perplexity)" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "GEO Engine - Generative Engine Optimization" } }
+                    ]
+                }
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": faqs.map((faq) => ({
+                    "@type": "Question",
+                    "name": faq.q,
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": faq.a
+                    }
+                }))
+            }
+        ]
+    };
 
     return (
         <div className="bg-[#F4F7EE] text-[#141912] font-sans w-full min-h-screen flex flex-col items-center select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
@@ -732,6 +748,19 @@ const SoftwareSolutions: React.FC = () => {
                         ))}
                     </div>
                 </section>
+
+                {/* ═══════════════════════════════════════════════════════
+                    AIO KEY TAKEAWAYS
+                ═══════════════════════════════════════════════════════ */}
+                <div className="max-w-3xl mx-auto">
+                    <KeyTakeaways
+                        takeaways={[
+                            "<strong>100% IP &amp; Source Code Ownership:</strong> Every custom React, TypeScript, Node.js, and Python application is delivered with full repositories and documentation.",
+                            "<strong>Built-In SEO, AEO &amp; GEO Engine:</strong> Engineered for Google Search, ChatGPT, Perplexity, and Google AI Overviews out of the box.",
+                            "<strong>3–6 Week MVP Velocity:</strong> Agile sprint delivery with weekly live builds and 40% typical cloud cost optimization on legacy rebuilds."
+                        ]}
+                    />
+                </div>
 
                 {/* ═══════════════════════════════════════════════════════
                     FAQ ACCORDION — Exact Home Page Pattern

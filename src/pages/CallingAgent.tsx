@@ -2,6 +2,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/Reveal';
+import KeyTakeaways from '../components/KeyTakeaways';
+import QuickCallbackCTA from '../components/QuickCallbackCTA';
 import { trackVoiceSamplePlay, trackCTA } from '../utils/analytics';
 
 // Pre-defined voice styles with Indian & Global names and native audio mappings
@@ -1690,6 +1692,29 @@ const CallingAgent: React.FC = () => {
 
         </Reveal>
       </section>
+
+      {/* =========================================================================
+          AIO KEY TAKEAWAYS & QUICK VOICE CALLBACK
+          ========================================================================= */}
+      <div className="container mx-auto px-4 sm:px-6 max-w-5xl">
+        <KeyTakeaways
+          takeaways={[
+            "<strong>Sub-Second Multilingual Voice AI:</strong> Natural inbound and outbound AI calling agents across Kannada, Hindi, Marathi, Gujarati, US English, and 100+ dialects.",
+            "<strong>Live DTMF &amp; Telephony Sync:</strong> Built-in interactive keypad handling, smart call routing, and instant CRM webhook updates.",
+            "<strong>24/7 Autonomous Operations:</strong> Replaces wait queues with instant zero-latency voice conversations ready for enterprise scale."
+          ]}
+        />
+      </div>
+
+      <QuickCallbackCTA
+        source="calling_agent_quick_callback"
+        badgeText="Custom Voice Agent Setup"
+        heading="Deploy an AI Calling Agent for Your Business"
+        subheading="Drop your number and email for a tailored live phone demo in your preferred language."
+        defaultTopic="AI Calling Agents"
+        topics={['Inbound Support Bot', 'Outbound Sales Calling', 'Multilingual IVR / DTMF', 'Custom Voice Cloning']}
+        whatsappMessage="Hi ANVRiksh team, I just tested your AI voice samples and want a custom calling agent demo."
+      />
 
       {/* =========================================================================
           8. HIGH CONVERTING FINAL CTA (Signature Emerald container)

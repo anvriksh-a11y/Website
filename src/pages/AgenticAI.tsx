@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import Reveal from '../components/Reveal';
+import KeyTakeaways from '../components/KeyTakeaways';
 import { trackCTA, trackPhoneClick } from '../utils/analytics';
 import { COMPANY_DETAILS } from '../constants/contact';
 
@@ -177,17 +178,32 @@ const AgenticAI: React.FC = () => {
 
   const structuredData = {
     '@context': 'https://schema.org',
-    '@type': 'Service',
-    serviceType: 'Agentic AI & Autonomous Multi-Agent Systems',
-    provider: {
-      '@type': 'Organization',
-      name: COMPANY_DETAILS.legalName,
-      identifier: COMPANY_DETAILS.registrationId,
-      url: 'https://anvriksh.com',
-    },
-    areaServed: 'Worldwide',
-    description:
-      'Enterprise Agentic AI solutions: Autonomous Multi-Agent Swarms, Tool Calling, LangGraph, CrewAI, Self-Healing Code Agents, and Process Automation.',
+    '@graph': [
+      {
+        '@type': 'Service',
+        serviceType: 'Agentic AI & Autonomous Multi-Agent Systems',
+        provider: {
+          '@type': 'Organization',
+          name: COMPANY_DETAILS.legalName,
+          identifier: COMPANY_DETAILS.registrationId,
+          url: 'https://anvriksh.com',
+        },
+        areaServed: 'Worldwide',
+        description:
+          'Enterprise Agentic AI solutions: Autonomous Multi-Agent Swarms, Tool Calling, LangGraph, CrewAI, Self-Healing Code Agents, and Process Automation.',
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((faq) => ({
+          '@type': 'Question',
+          name: faq.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.a,
+          },
+        })),
+      },
+    ],
   };
 
   return (
@@ -863,6 +879,17 @@ const AgenticAI: React.FC = () => {
               </Reveal>
             ))}
           </div>
+        </div>
+
+        {/* ————————————————— AIO KEY TAKEAWAYS ————————————————— */}
+        <div className="mb-14 max-w-4xl mx-auto">
+          <KeyTakeaways
+            takeaways={[
+              "<strong>99.2% Task Completion:</strong> Deterministic LangGraph &amp; CrewAI multi-agent swarms decompose goals, call SQL/REST APIs, and self-correct errors.",
+              "<strong>Sub-380ms Tool Routing:</strong> Sandboxed tool execution with human-in-the-loop (HITL) sign-off gates for high-value financial or CRM mutations.",
+              "<strong>84% Routine Ops Automated:</strong> Deployed in Finance AP reconciliation, autonomous lead research, and DevOps crash triage."
+            ]}
+          />
         </div>
 
         {/* ————————————————— FAQ SECTION ————————————————— */}

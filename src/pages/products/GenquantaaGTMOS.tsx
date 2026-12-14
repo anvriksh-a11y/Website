@@ -19,6 +19,7 @@ import GTMOSPurchaseOptions from '../../components/products/gtm-os/GTMOSPurchase
 import GTMOSBusinessValue from '../../components/products/gtm-os/GTMOSBusinessValue';
 import GTMOSFAQ from '../../components/products/gtm-os/GTMOSFAQ';
 import GTMOSContactCTA from '../../components/products/gtm-os/GTMOSContactCTA';
+import KeyTakeaways from '../../components/KeyTakeaways';
 
 const GenquantaaGTMOS: React.FC = () => {
   const [showStickyNav, setShowStickyNav] = useState(false);
@@ -77,6 +78,7 @@ const GenquantaaGTMOS: React.FC = () => {
         "name": "Genquantaa GTM OS",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web, Cloud",
+        "sameAs": "https://www.producthunt.com/products/genquantaa-gtm-os",
         "description": "AI-Powered Go-To-Market Operating System bringing customer discovery, lead intelligence, campaign execution, multichannel engagement, and growth analytics into one unified platform.",
         "offers": [
           {
@@ -226,6 +228,17 @@ const GenquantaaGTMOS: React.FC = () => {
 
       {/* SECTION 11: BUSINESS VALUE (8 CORE PROPOSITIONS) */}
       <GTMOSBusinessValue />
+
+      {/* AIO SUMMARY BLOCK */}
+      <div className="container mx-auto px-4 sm:px-6 max-w-5xl pb-8">
+        <KeyTakeaways
+          takeaways={[
+            "<strong>24 Coordinated AI Agents:</strong> Unifies lead discovery, SMTP/WhatsApp verification, ICP scoring, content generation, and outreach under one platform.",
+            "<strong>True Multichannel Execution:</strong> Orchestrates Cold Email (with warm-up &amp; inbox rotation), WhatsApp Business API, LinkedIn, SMS, and AI Voice Calling.",
+            "<strong>SaaS or Full License Ownership:</strong> Available via Managed Cloud SaaS or dedicated Enterprise Software Purchase with CRM sync (HubSpot &amp; Salesforce)."
+          ]}
+        />
+      </div>
 
       {/* SECTION 12: FREQUENTLY ASKED QUESTIONS (12 ACCORDIONS WITH SEARCH) */}
       <GTMOSFAQ />

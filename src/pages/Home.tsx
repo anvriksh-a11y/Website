@@ -14,6 +14,7 @@ import Pricing from '../components/Pricing';
 import Testimonials from '../components/Testimonials';
 import FAQ from '../components/FAQ';
 import KeyTakeaways from '../components/KeyTakeaways';
+import QuickCallbackCTA from '../components/QuickCallbackCTA';
 import SEO from '../components/SEO';
 
 const Home: React.FC = () => {
@@ -76,7 +77,7 @@ const Home: React.FC = () => {
                 },
                 "address": {
                     "@type": "PostalAddress",
-                    "streetAddress": "H.No.5, Block No 17/A, RajeevGandhiHousingColony, Belgaum Fort",
+                    "streetAddress": "H.No.5, Block No 17/A, RajeevGandhiHousingColony, Belgaum Fort, Belgaum, Belgaum",
                     "addressLocality": "Belgaum",
                     "addressRegion": "Karnataka",
                     "postalCode": "590016",
@@ -173,6 +174,13 @@ const Home: React.FC = () => {
                     ]} />
                 </div>
                 
+                <QuickCallbackCTA
+                    source="home_quick_callback"
+                    heading="Get a Live Demo or Custom Architecture Quote"
+                    subheading="Share your details for a 15-minute engineering walkthrough — or message us instantly on WhatsApp."
+                    defaultTopic="AI Calling Agents"
+                />
+
                 <FAQ />
             </div>
             {/* <EbookPopup /> */}

@@ -17,6 +17,7 @@ ANVRiksh is an India-based deep-technology firm specializing in Sovereign Agenti
 
 ### 3. Genquantaa GTM OS (Revenue Automation Platform)
 - **URL**: https://anvriksh.com/platform
+- **Product Hunt**: https://www.producthunt.com/products/genquantaa-gtm-os
 - **Description**: 24 modular AI agents orchestrating end-to-end Go-To-Market pipelines: ICP discovery, AI lead enrichment, automated multi-channel outreach (Email, WhatsApp, LinkedIn, Voice), meeting booking, and predictive revenue analytics.
 
 ### 4. Custom Software Development & Web Engineering

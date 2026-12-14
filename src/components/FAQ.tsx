@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import Reveal from './Reveal';
 
 const FAQ: React.FC = () => {
@@ -11,31 +11,23 @@ const FAQ: React.FC = () => {
     { question: "Can I integrate with my own API?", answer: "Yes, you can connect any custom API to your agents. Our platform supports OpenAPI specifications for automatic tool generation." },
   ];
 
-  useEffect(() => {
-    const schema = {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": faqs.map(faq => ({
-        "@type": "Question",
-        "name": faq.question,
-        "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
-      }))
-    };
-    let script = document.querySelector('#faq-schema');
-    if (!script) {
-      script = document.createElement('script');
-      script.id = 'faq-schema';
-      script.setAttribute('type', 'application/ld+json');
-      document.head.appendChild(script);
-    }
-    script.textContent = JSON.stringify(schema);
-    return () => {
-      if (script && script.parentNode) script.parentNode.removeChild(script);
-    };
-  }, []);
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map(faq => ({
+      "@type": "Question",
+      "name": faq.question,
+      "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
+    }))
+  };
 
   return (
     <section className="py-20 sm:py-28 bg-[#F4F7EE] relative overflow-hidden select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      <script
+        id="faq-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[640px] h-[300px] rounded-full pointer-events-none opacity-40" style={{ background: 'radial-gradient(ellipse at center, #E3EDE0 0%, transparent 70%)', filter: 'blur(52px)' }} />
       <div className="container mx-auto px-5 max-w-3xl relative z-10">
         <Reveal variant="up" duration={750}>
