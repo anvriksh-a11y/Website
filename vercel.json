@@ -1,4 +1,16 @@
 {
+    "redirects": [
+        {
+            "source": "/ai-voice-assistant",
+            "destination": "/calling-agent",
+            "permanent": true
+        },
+        {
+            "source": "/company/technical-partners",
+            "destination": "/company/who-we-are",
+            "permanent": true
+        }
+    ],
     "rewrites": [
         {
             "source": "/(agentic-ai|calling-agent|platform|software-solutions|data-solutions|gen-ai|digital-marketing|privacy-policy|terms-and-conditions)",

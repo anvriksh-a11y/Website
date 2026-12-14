@@ -46,6 +46,7 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/calling-agent" element={<CallingAgent />} />
               <Route path="/callingagent" element={<Navigate to="/calling-agent" replace />} />
+              <Route path="/ai-voice-assistant" element={<Navigate to="/calling-agent" replace />} />
               <Route path="/data-solutions" element={<DataSolutions />} />
               <Route path="/data-engineering" element={<Navigate to="/data-solutions" replace />} />
               <Route path="/cloud-data-engineering" element={<Navigate to="/data-solutions" replace />} />

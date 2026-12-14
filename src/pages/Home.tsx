@@ -26,12 +26,7 @@ const Home: React.FC = () => {
                 "name": "ANVRiksh",
                 "alternateName": ["ANVRiksh Tech Solutions LLP", "ANVRiksh Tech Solutions", "ANVRiksh AI", "ANVRiksh Tech"],
                 "url": "https://anvriksh.com/",
-                "description": "Enterprise-grade Agentic AI Orchestration and Software Solutions.",
-                "potentialAction": {
-                    "@type": "SearchAction",
-                    "target": "https://anvriksh.com/search?q={search_term_string}",
-                    "query-input": "required name=search_term_string"
-                }
+                "description": "Enterprise-grade Agentic AI Orchestration and Software Solutions."
             },
             {
                 "@type": "Organization",
