@@ -13,7 +13,7 @@
     ],
     "rewrites": [
         {
-            "source": "/(agentic-ai|calling-agent|platform|software-solutions|data-solutions|gen-ai|digital-marketing|privacy-policy|terms-and-conditions)",
+            "source": "/(agentic-ai|calling-agent|platform|software-solutions|data-solutions|gen-ai|digital-marketing|privacy-policy|terms-and-conditions|careers)",
             "destination": "/_seo/$1.html"
         },
         {

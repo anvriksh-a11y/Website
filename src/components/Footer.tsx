@@ -134,6 +134,7 @@ const Footer: React.FC = () => {
             </p>
             <div className="flex flex-wrap items-center gap-4 sm:gap-6">
               <Link to="/company/who-we-are" className="hover:text-white transition-colors">About Us</Link>
+              <Link to="/careers" className="hover:text-white transition-colors">Careers</Link>
               <Link to="/company/contact-us" className="hover:text-white transition-colors">Contact</Link>
               <Link to="/platform" className="hover:text-white transition-colors">Platform</Link>
               <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>

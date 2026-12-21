@@ -24,6 +24,7 @@ const GenquantaaGTMOS = lazy(() => import('./pages/products/GenquantaaGTMOS'));
 const CallingAgent = lazy(() => import('./pages/CallingAgent'));
 const DataSolutions = lazy(() => import('./pages/DataSolutions'));
 const AgenticAI = lazy(() => import('./pages/AgenticAI'));
+const Careers = lazy(() => import('./pages/Careers'));
 
 function App() {
   return (
@@ -64,6 +65,8 @@ function App() {
               <Route path="/resources/whitepaper" element={<Whitepaper />} />
               <Route path="/company/who-we-are" element={<WhoWeAre />} />
               <Route path="/company/contact-us" element={<ContactUs />} />
+              <Route path="/careers" element={<Careers />} />
+              <Route path="/company/careers" element={<Navigate to="/careers" replace />} />
               <Route path="/company/technical-partners" element={<Navigate to="/company/who-we-are" replace />} />
               <Route path="/platform" element={<GenquantaaGTMOS />} />
               <Route path="/products/genquantaa-gtm-os" element={<Navigate to="/platform" replace />} />

@@ -21,6 +21,7 @@ import GenquantaaGTMOS from './pages/products/GenquantaaGTMOS';
 import CallingAgent from './pages/CallingAgent';
 import DataSolutions from './pages/DataSolutions';
 import AgenticAI from './pages/AgenticAI';
+import Careers from './pages/Careers';
 
 export const ARTICLE_FILES: Record<string, string> = Object.fromEntries(
   Object.entries(articles).map(([slug, meta]) => [slug, meta.file])
@@ -37,6 +38,7 @@ export const PRERENDER_ROUTES: string[] = [
   '/digital-marketing',
   '/company/who-we-are',
   '/company/contact-us',
+  '/careers',
   '/resources/case-studies',
   '/resources/blogs',
   '/resources/ebooks',
@@ -74,6 +76,7 @@ export function renderRoute(
                 <Route path="/resources/whitepaper" element={<Whitepaper />} />
                 <Route path="/company/who-we-are" element={<WhoWeAre />} />
                 <Route path="/company/contact-us" element={<ContactUs />} />
+                <Route path="/careers" element={<Careers />} />
                 <Route path="/platform" element={<GenquantaaGTMOS />} />
                 <Route path="/privacy-policy" element={<PrivacyPolicy />} />
                 <Route path="/terms-and-conditions" element={<TermsAndConditions />} />

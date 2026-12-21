@@ -17,13 +17,22 @@ const serviceItems: ServiceDropdownItem[] = [
   { label: 'Data Solutions', to: '/data-solutions', icon: 'fas fa-database' },
 ];
 
+const companyItems: { label: string; to: string; icon: string; badge?: string }[] = [
+  { label: 'Who We Are', to: '/company/who-we-are', icon: 'fas fa-building' },
+  { label: 'Careers', to: '/careers', icon: 'fas fa-briefcase', badge: 'Hiring' },
+  { label: 'Contact Us', to: '/company/contact-us', icon: 'fas fa-envelope' },
+];
+
 const Navbar: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
   const [isMobileServicesOpen, setIsMobileServicesOpen] = useState(false);
+  const [isCompanyOpen, setIsCompanyOpen] = useState(false);
+  const [isMobileCompanyOpen, setIsMobileCompanyOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
   const dropdownTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const companyTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 15);
@@ -36,16 +45,31 @@ const Navbar: React.FC = () => {
     setIsMenuOpen(false);
     setIsServicesOpen(false);
     setIsMobileServicesOpen(false);
+    setIsCompanyOpen(false);
+    setIsMobileCompanyOpen(false);
   }, [location.pathname]);
 
   const handleDropdownEnter = () => {
     if (dropdownTimeoutRef.current) clearTimeout(dropdownTimeoutRef.current);
     setIsServicesOpen(true);
+    setIsCompanyOpen(false);
   };
 
   const handleDropdownLeave = () => {
     dropdownTimeoutRef.current = setTimeout(() => {
       setIsServicesOpen(false);
+    }, 150);
+  };
+
+  const handleCompanyEnter = () => {
+    if (companyTimeoutRef.current) clearTimeout(companyTimeoutRef.current);
+    setIsCompanyOpen(true);
+    setIsServicesOpen(false);
+  };
+
+  const handleCompanyLeave = () => {
+    companyTimeoutRef.current = setTimeout(() => {
+      setIsCompanyOpen(false);
     }, 150);
   };
 
@@ -162,17 +186,73 @@ const Navbar: React.FC = () => {
               Blogs
             </Link>
 
-            {/* 4. Company */}
-            <Link
-              to="/company/who-we-are"
-              className={`relative px-3.5 py-1.5 rounded-full text-[13px] font-semibold transition-all duration-200 ${
-                location.pathname === '/company/who-we-are'
-                  ? 'text-[#003D2B] bg-white shadow-xs'
-                  : 'text-[#4E5B49] hover:text-[#141912] hover:bg-white/60'
-              }`}
+            {/* 4. Company Dropdown (Who We Are, Careers, Contact Us) */}
+            <div
+              className="relative"
+              onMouseEnter={handleCompanyEnter}
+              onMouseLeave={handleCompanyLeave}
             >
-              Company
-            </Link>
+              <button
+                onClick={() => setIsCompanyOpen(!isCompanyOpen)}
+                className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[13px] font-semibold transition-all duration-200 ${
+                  isCompanyOpen ||
+                  location.pathname.startsWith('/company') ||
+                  location.pathname === '/careers'
+                    ? 'text-[#003D2B] bg-white shadow-xs'
+                    : 'text-[#4E5B49] hover:text-[#141912] hover:bg-white/60'
+                }`}
+                aria-expanded={isCompanyOpen}
+              >
+                <span>Company</span>
+                <svg
+                  className={`w-3 h-3 text-[#4E5B49] transition-transform duration-200 ${isCompanyOpen ? 'rotate-180 text-[#003D2B]' : ''}`}
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </button>
+
+              <div
+                className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 transition-all duration-200 z-50 ${
+                  isCompanyOpen
+                    ? 'opacity-100 translate-y-0 pointer-events-auto visible'
+                    : 'opacity-0 -translate-y-2 pointer-events-none invisible'
+                }`}
+              >
+                <div className="w-56 rounded-[20px] p-2 bg-white/95 backdrop-blur-xl border border-[#D5E1CE] shadow-[0_16px_40px_rgba(20,25,18,0.12)] space-y-1">
+                  {companyItems.map((item) => (
+                    <Link
+                      key={item.label}
+                      to={item.to}
+                      onClick={() => {
+                        setIsCompanyOpen(false);
+                        if (item.to === '/careers') {
+                          trackCTA('Careers - Navbar Company Dropdown', '/careers');
+                        }
+                      }}
+                      className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[13px] font-semibold text-[#141912] hover:text-[#003D2B] hover:bg-[#F4F7EE] transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <span className="w-7 h-7 rounded-lg bg-[#E3EDE0] border border-[#D3E2CF] flex items-center justify-center text-[#003D2B] group-hover:scale-110 group-hover:bg-[#003D2B] group-hover:text-white transition-all shrink-0">
+                          <i className={`${item.icon} text-xs`} />
+                        </span>
+                        <span>{item.label}</span>
+                      </div>
+                      {item.badge && (
+                        <span className="px-2 py-0.5 rounded-full bg-[#E3EDE0] border border-[#D3E2CF] text-[10px] font-bold text-[#003D2B]">
+                          {item.badge}
+                        </span>
+                      )}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
 
           </nav>
 
@@ -305,14 +385,56 @@ const Navbar: React.FC = () => {
               Blogs
             </Link>
 
-            {/* Mobile 4. Company */}
-            <Link
-              to="/company/who-we-are"
-              onClick={() => setIsMenuOpen(false)}
-              className="px-4 py-2 rounded-xl text-sm font-semibold text-[#141912] hover:bg-black/[0.04]"
-            >
-              Company
-            </Link>
+            {/* Mobile 4. Company Collapsible (Who We Are, Careers, Contact Us) */}
+            <div>
+              <button
+                onClick={() => setIsMobileCompanyOpen(!isMobileCompanyOpen)}
+                className="w-full flex items-center justify-between px-4 py-2 rounded-xl text-sm font-semibold text-[#141912] hover:bg-black/[0.04]"
+              >
+                <span>Company</span>
+                <svg
+                  className={`w-3.5 h-3.5 text-[#4E5B49] transition-transform duration-200 ${isMobileCompanyOpen ? 'rotate-180' : ''}`}
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </button>
+
+              <div
+                className={`overflow-hidden transition-all duration-200 pl-4 space-y-1 ${
+                  isMobileCompanyOpen ? 'max-h-60 opacity-100 mt-1 mb-2' : 'max-h-0 opacity-0'
+                }`}
+              >
+                {companyItems.map((item) => (
+                  <Link
+                    key={item.label}
+                    to={item.to}
+                    onClick={() => {
+                      setIsMenuOpen(false);
+                      if (item.to === '/careers') {
+                        trackCTA('Careers - Navbar Mobile Dropdown', '/careers');
+                      }
+                    }}
+                    className="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#4E5B49] hover:text-[#003D2B] hover:bg-black/[0.04]"
+                  >
+                    <div className="flex items-center gap-2.5">
+                      <i className={`${item.icon} text-[10px] text-[#003D2B]`} />
+                      <span>{item.label}</span>
+                    </div>
+                    {item.badge && (
+                      <span className="px-2 py-0.5 rounded-full bg-[#E3EDE0] border border-[#D3E2CF] text-[10px] font-bold text-[#003D2B]">
+                        {item.badge}
+                      </span>
+                    )}
+                  </Link>
+                ))}
+              </div>
+            </div>
 
             <div className="h-px bg-[#D5E1CE] my-1" />
 
