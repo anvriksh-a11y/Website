@@ -44,7 +44,8 @@ const Home: React.FC = () => {
                 "url": "https://anvriksh.com",
                 "logo": "https://anvriksh.com/title.png",
                 "sameAs": [
-                    "https://www.linkedin.com/company/anvriksh/",
+                    "https://www.linkedin.com/company/anvriksh-tech-solutions-llp",
+                    "https://www.facebook.com/profile.php?id=61597715642761",
                     "https://www.instagram.com/anvriksh/",
                     "https://github.com/anvriksh-a11y",
                     "https://www.producthunt.com/products/genquantaa-gtm-os"

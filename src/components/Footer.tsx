@@ -45,7 +45,8 @@ const Footer: React.FC = () => {
               </p>
               <div className="flex gap-2.5 pt-1">
                 {[
-                  { href: 'https://www.linkedin.com/company/anvriksh/', label: 'LinkedIn', icon: 'fab fa-linkedin-in' },
+                  { href: 'https://www.linkedin.com/company/anvriksh-tech-solutions-llp', label: 'LinkedIn', icon: 'fab fa-linkedin-in' },
+                  { href: 'https://www.facebook.com/profile.php?id=61597715642761', label: 'Facebook', icon: 'fab fa-facebook-f' },
                   { href: 'https://wa.me/918618293833', label: 'WhatsApp', icon: 'fab fa-whatsapp', wa: true },
                   { href: 'https://www.instagram.com/anvriksh/', label: 'Instagram', icon: 'fab fa-instagram' },
                   { href: 'https://www.producthunt.com/products/genquantaa-gtm-os', label: 'Product Hunt', icon: 'fab fa-product-hunt' },

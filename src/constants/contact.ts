@@ -29,7 +29,8 @@ export const COMPANY_DETAILS = {
         mapUrl: "https://www.google.com/maps/search/?api=1&query=Rajeev+Gandhi+Housing+Colony+Belgaum+Fort+Belgaum+Karnataka+590016"
     },
     socialLinks: {
-        linkedin: "https://www.linkedin.com/company/anvriksh/",
+        linkedin: "https://www.linkedin.com/company/anvriksh-tech-solutions-llp",
+        facebook: "https://www.facebook.com/profile.php?id=61597715642761",
         instagram: "https://www.instagram.com/anvriksh/"
     }
 };
