@@ -15,6 +15,15 @@ const INSTAGRAM_POST_URLS = [
 
 const articlesList = [
     {
+        slug: '/generative-ai-ecosystem-guide-2026',
+        image: '/generative_ai_explained_simply.jpg',
+        category: 'AI Basics & Ecosystem',
+        date: 'Dec 21, 2026',
+        readTime: '7 min read',
+        title: 'Generative AI: From Ideas to Business Impact — Understanding the Complete AI Ecosystem',
+        description: 'How Generative AI connects ideation, design, custom LLMs/RAG, Voice AI, and Agentic AI automation into measurable business growth.'
+    },
+    {
         slug: '/why-every-small-business-needs-a-website-2026',
         image: zohoHero,
         category: 'Business Growth',
@@ -200,7 +209,7 @@ const Blogs: React.FC = () => {
                                 </h2>
                             </div>
                             <span className="text-xs font-bold text-[#003D2B] bg-white/80 backdrop-blur-sm border border-[#D5E1CE] px-3.5 py-1.5 rounded-full shadow-2xs">
-                                5 Deep Dives Available
+                                6 Deep Dives Available
                             </span>
                         </div>
                     </Reveal>

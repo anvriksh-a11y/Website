@@ -98,6 +98,12 @@
 
   <!-- Articles & Guides -->
   <url>
+    <loc>https://anvriksh.com/generative-ai-ecosystem-guide-2026</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://anvriksh.com/why-every-small-business-needs-a-website-2026</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>

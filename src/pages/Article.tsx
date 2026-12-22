@@ -24,6 +24,15 @@ export const articles: Record<string, {
     publishedDate?: string;
     image?: string;
 }> = {
+    'generative-ai-ecosystem-guide-2026': {
+        file: '/generative-ai-ecosystem-guide-2026.md',
+        title: 'Generative AI: From Ideas to Business Impact — Understanding the Complete AI Ecosystem',
+        metaTitle: 'Generative AI: From Ideas to Business Impact (2026 Ecosystem Guide) | ANVRiksh',
+        metaDescription: 'Explore the 5-stage Generative AI ecosystem from ideation and visual design to LLMs, RAG, Voice AI, Agentic AI, and measurable workflow automation.',
+        author: 'ANVRiksh Tech Solutions LLP',
+        publishedDate: '2026-12-21',
+        image: '/generative_ai_explained_simply.jpg'
+    },
     'why-every-small-business-needs-a-website-2026': {
         file: '/why-every-small-business-needs-a-website-in-2026.md',
         title: 'Why Every Small Business Needs a Website in 2026',
