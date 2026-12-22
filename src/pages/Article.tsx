@@ -24,6 +24,15 @@ export const articles: Record<string, {
     publishedDate?: string;
     image?: string;
 }> = {
+    'rag-demo-to-production-guide': {
+        file: '/rag-demo-to-production-guide.md',
+        title: 'Moving RAG from Demo to Production: Why Prototypes Stall & How to Build Production RAG in India',
+        metaTitle: 'Moving RAG from Demo to Production (India Engineering Guide) | ANVRiksh',
+        metaDescription: 'Why enterprise RAG demos stall before production—covering RBAC, hybrid BM25 reranking, vLLM/sLLM cost optimization, RAGAS evals, and shortlisting AI engineering firms in India.',
+        author: 'ANVRiksh Tech Solutions LLP',
+        publishedDate: '2026-12-22',
+        image: '/rag_demo_to_production_hero.png'
+    },
     'generative-ai-ecosystem-guide-2026': {
         file: '/generative-ai-ecosystem-guide-2026.md',
         title: 'Generative AI: From Ideas to Business Impact — Understanding the Complete AI Ecosystem',

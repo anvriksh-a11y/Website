@@ -15,6 +15,15 @@ const INSTAGRAM_POST_URLS = [
 
 const articlesList = [
     {
+        slug: '/rag-demo-to-production-guide',
+        image: '/rag_demo_to_production_hero.png',
+        category: 'Production RAG & LLMs',
+        date: 'Dec 22, 2026',
+        readTime: '8 min read',
+        title: 'Moving RAG from Demo to Production: Engineering & Shortlisting Guide',
+        description: 'Why enterprise RAG demos stall before production—and how to harden RBAC permissions, hybrid retrieval, vLLM/sLLM cost optimization, and automated evals.'
+    },
+    {
         slug: '/generative-ai-ecosystem-guide-2026',
         image: '/generative_ai_explained_simply.jpg',
         category: 'AI Basics & Ecosystem',
@@ -209,7 +218,7 @@ const Blogs: React.FC = () => {
                                 </h2>
                             </div>
                             <span className="text-xs font-bold text-[#003D2B] bg-white/80 backdrop-blur-sm border border-[#D5E1CE] px-3.5 py-1.5 rounded-full shadow-2xs">
-                                6 Deep Dives Available
+                                7 Deep Dives Available
                             </span>
                         </div>
                     </Reveal>

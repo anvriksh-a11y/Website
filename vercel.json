@@ -21,7 +21,7 @@
             "destination": "/_seo/$1.html"
         },
         {
-            "source": "/(generative-ai-ecosystem-guide-2026|why-every-small-business-needs-a-website-2026|how-ai-agents-are-reshaping-small-businesses|enterprise-ai-agents-guide-2026|ai-agents-vs-traditional-chatbots|custom-software-development-roi)",
+            "source": "/(rag-demo-to-production-guide|generative-ai-ecosystem-guide-2026|why-every-small-business-needs-a-website-2026|how-ai-agents-are-reshaping-small-businesses|enterprise-ai-agents-guide-2026|ai-agents-vs-traditional-chatbots|custom-software-development-roi)",
             "destination": "/_seo/$1.html"
         },
         {

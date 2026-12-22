@@ -51,8 +51,12 @@ const GENAI_FAQS = [
     a: 'We audit prompt bloat, add semantic response caching, route simple queries to optimized sLLMs, and deploy quantized weights (AWQ, GPTQ, GGUF) on vLLM or TensorRT-LLM. Most enterprise teams achieve 2x–4x faster first-token speed and reduce monthly AI bills by 40%–65%.',
   },
   {
-    q: 'Does ANVRiksh offer custom LLM and Generative AI services in Bangalore, Karnataka, and globally?',
-    a: 'Yes. Headquartered in Belgaum, Karnataka, ANVRiksh Tech Solutions LLP builds and deploys private LLMs, sLLMs, and internal RAG systems for enterprises across Bangalore, Karnataka, India, and international clients.',
+    q: 'Why do enterprise RAG demos stall before production—and how do you fix it?',
+    a: 'Most RAG prototypes work on 10 clean PDFs but stall in production due to broken table/scan extraction, missing document-level RBAC permissions, >3s latency, high token bills, and unmeasured hallucinations. ANVRiksh moves RAG from demo to production using layout-aware chunking, Hybrid Vector + BM25 reranking, strict RBAC ACLs, vLLM/sLLM routing, and automated RAGAS faithfulness evaluations.',
+  },
+  {
+    q: 'Does ANVRiksh offer custom LLM and LLM optimization services in Bangalore, Karnataka, and India?',
+    a: 'Yes. Headquartered in Belgaum, Karnataka, ANVRiksh Tech Solutions LLP builds and optimizes production RAG pipelines, custom LLMs, and private sLLMs for startups and enterprises in Bangalore, Karnataka, across India, and globally.',
   },
   {
     q: 'Is our proprietary company data ever used to train public AI models?',
@@ -111,9 +115,9 @@ const GenAI: React.FC = () => {
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       <SEO
-        title="Custom LLM, sLLM, Optimization & Internal RAG Services | ANVRiksh"
-        description="Build custom LLMs, deploy private Small Language Models (sLLM), optimize inference speed & token costs, and launch secure internal RAG knowledge systems across Bangalore, India & globally."
-        keywords="custom LLM development, LLM optimization, sLLM small language model, internal RAG AI model, enterprise RAG system, large language model LLM services Bangalore, private LLM Karnataka India, vLLM quantization, QLoRA fine-tuning, ANVRiksh Tech Solutions LLP"
+        title="Production RAG, Custom LLM & LLM Optimization Services Bangalore | ANVRiksh"
+        description="Stuck taking a RAG demo to production? ANVRiksh engineers production RAG systems, custom LLMs, private sLLMs, and LLM optimization services (up to 65% lower cost) in Bangalore, India & globally."
+        keywords="production RAG build India, RAG demo to production, LLM optimization services in Bangalore, large language model LLM services Bangalore, custom LLM development, sLLM small language model, internal RAG AI model, enterprise RAG system, vLLM quantization, ANVRiksh Tech Solutions LLP"
         canonicalUrl="https://anvriksh.com/gen-ai"
         structuredData={structuredData}
         ogImage="/og-image.jpg"
@@ -513,7 +517,7 @@ const GenAI: React.FC = () => {
             </p>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             {[
               {
                 step: '01',
@@ -548,6 +552,58 @@ const GenAI: React.FC = () => {
               </Reveal>
             ))}
           </div>
+
+          {/* Moving RAG from Demo to Production Diagnostic Strip */}
+          <Reveal variant="up">
+            <div className="rounded-[28px] bg-white border border-[#D5E1CE] p-7 sm:p-10 shadow-xs">
+              <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7 pb-5 border-b border-[#EAEFE5]">
+                <div>
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#E3EDE0] border border-[#D3E2CF] text-[11px] font-bold text-[#003D2B] mb-2.5">
+                    Demo → Production Rescue
+                  </span>
+                  <h3 className="text-2xl sm:text-3xl font-[800] text-[#141912] tracking-[-0.025em]">
+                    Stuck Taking Your <span className="text-[#003D2B]">RAG Demo to Production?</span>
+                  </h3>
+                </div>
+                <Link
+                  to="/rag-demo-to-production-guide"
+                  className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#003D2B] hover:underline shrink-0"
+                >
+                  <span>Read Full Production RAG Guide</span>
+                  <i className="fas fa-arrow-right text-[10px]" />
+                </Link>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                {[
+                  {
+                    title: 'Layout-Aware PDF & Table Parsing',
+                    desc: 'Fix broken tables, charts, and SKU codes using hybrid dense + BM25 search and cross-encoder reranking.',
+                  },
+                  {
+                    title: 'Strict RBAC Permission Sync',
+                    desc: 'Enforce department & file-level permissions from SharePoint, Drive, and SQL before chunks hit the prompt.',
+                  },
+                  {
+                    title: 'vLLM & sLLM Cost Optimization',
+                    desc: 'Cut latency under 1s and slash token bills up to 65% via AWQ quantization, prompt caching & sLLM routing.',
+                  },
+                  {
+                    title: 'RAGAS Evals & CI Guardrails',
+                    desc: 'Measure faithfulness, context recall, and citation accuracy automatically on every prompt or index change.',
+                  },
+                ].map((blocker) => (
+                  <div key={blocker.title} className="p-5 rounded-2xl bg-[#F4F7EE] border border-[#D5E1CE]">
+                    <h4 className="text-sm font-[800] text-[#141912] mb-2 flex items-start gap-2">
+                      <i className="fas fa-check-circle text-[#003D2B] mt-0.5 text-xs shrink-0" />
+                      <span>{blocker.title}</span>
+                    </h4>
+                    <p className="text-xs text-[#4E5B49] leading-relaxed">{blocker.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 
