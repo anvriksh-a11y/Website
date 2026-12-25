@@ -3,10 +3,11 @@ import { Link } from 'react-router-dom';
 import { trackWhatsAppClick, trackPhoneClick } from '../utils/analytics';
 import { COMPANY_DETAILS } from '../constants/contact';
 import Reveal from './Reveal';
+import RegistrationBadges from './RegistrationBadges';
 
 const Footer: React.FC = () => {
   return (
-    <footer className="relative mt-0 select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <footer className="relative mt-0" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       {/* Transition hairline */}
       <div className="mx-auto max-w-7xl px-3 sm:px-4">
         <div className="h-px bg-[#D5E1CE]" />
@@ -119,19 +120,17 @@ const Footer: React.FC = () => {
             </div>
           </div>
 
-          <div className="pt-7 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-xs text-[#A7C2B2] gap-4">
-            <p>
-              &copy; 2026 ANVRiksh Tech Solutions LLP. All rights reserved. •{' '}
-              <a
-                href="https://www.mca.gov.in/"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Verify ANVRiksh Tech Solutions LLP (LLPIN: ADA-3944) on Ministry of Corporate Affairs (MCA)"
-                className="hover:text-white underline decoration-[#A7C2B2]/40 underline-offset-2 transition-colors"
-              >
-                MCA LLPIN: ADA-3944
-              </a>
-            </p>
+          {/* Official Govt. Registrations Bar */}
+          <div className="mb-8 pt-6 border-t border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div className="text-xs font-bold uppercase tracking-wider text-[#A7C2B2] flex items-center gap-2 justify-center lg:justify-start">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#A7E2AF]" />
+              <span>Officially Registered &amp; Compliant Indian Enterprise</span>
+            </div>
+            <RegistrationBadges variant="footer" />
+          </div>
+
+          <div className="pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-xs text-[#A7C2B2] gap-4">
+            <p>&copy; 2026 ANVRiksh Tech Solutions LLP. All rights reserved.</p>
             <div className="flex flex-wrap items-center gap-4 sm:gap-6">
               <Link to="/company/who-we-are" className="hover:text-white transition-colors">About Us</Link>
               <Link to="/careers" className="hover:text-white transition-colors">Careers</Link>

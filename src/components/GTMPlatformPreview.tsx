@@ -50,7 +50,7 @@ const GTMPlatformPreview: React.FC = () => {
   return (
     <section 
       ref={containerRef}
-      className="relative pt-4 sm:pt-8 pb-16 sm:pb-24 bg-[#F4F7EE] select-none overflow-hidden" 
+      className="relative pt-4 sm:pt-8 pb-16 sm:pb-24 bg-[#F4F7EE] overflow-hidden" 
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* Ambient background glow on page */}

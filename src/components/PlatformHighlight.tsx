@@ -4,7 +4,7 @@ import Reveal from './Reveal';
 
 const PlatformHighlight: React.FC = () => {
   return (
-    <section className="py-20 sm:py-28 bg-[#F4F7EE] relative overflow-hidden select-none" id="gtm-section" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <section className="py-20 sm:py-28 bg-[#F4F7EE] relative overflow-hidden" id="gtm-section" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       <div className="absolute top-0 left-0 w-[560px] h-[420px] rounded-full pointer-events-none opacity-40" style={{ background: 'radial-gradient(circle, #E3EDE0 0%, transparent 70%)', filter: 'blur(70px)' }} />
 
       <div className="container mx-auto px-6 max-w-7xl relative">

@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import emailjs from '@emailjs/browser';
 import SEO from '../../components/SEO';
 import Reveal from '../../components/Reveal';
+import RegistrationBadges from '../../components/RegistrationBadges';
 import { trackLead, trackPhoneClick, trackWhatsAppClick } from '../../utils/analytics';
 import { COMPANY_DETAILS } from '../../constants/contact';
 
@@ -82,7 +83,7 @@ const ContactUs: React.FC = () => {
 
     return (
         <div 
-            className="min-h-screen text-[#141912] select-none pt-28 sm:pt-36 pb-24 sm:pb-32 overflow-hidden relative" 
+            className="min-h-screen text-[#141912] pt-28 sm:pt-36 pb-24 sm:pb-32 overflow-hidden relative" 
             style={{ 
                 fontFamily: "'Plus Jakarta Sans', sans-serif",
                 background: 'radial-gradient(135% 120% at 50% -10%, #FFFFFF 0%, #E8F4E5 32%, #DFEFE0 62%, #F5ECE0 100%)'
@@ -284,6 +285,10 @@ const ContactUs: React.FC = () => {
                                     <i className="fas fa-server text-[#003D2B]" />
                                     <span>Zero public training on client data</span>
                                 </div>
+                                <div className="flex items-center gap-2">
+                                    <i className="fas fa-file-invoice text-[#003D2B]" />
+                                    <span>Official MCA, GST &amp; Udyam MSME Registered Enterprise</span>
+                                </div>
                             </div>
 
                         </div>
@@ -456,6 +461,9 @@ const ContactUs: React.FC = () => {
                                     {COMPANY_DETAILS.address.line2}<br />
                                     {COMPANY_DETAILS.address.line3}
                                 </p>
+                                <div className="pt-3">
+                                    <RegistrationBadges variant="light" />
+                                </div>
                             </div>
 
                             <div className="md:col-span-5 flex md:justify-end">

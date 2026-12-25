@@ -48,7 +48,7 @@ export const GTMOSHero: React.FC = () => {
 
   return (
     <section 
-      className="relative w-full pt-6 sm:pt-8 md:pt-10 pb-16 md:pb-24 bg-[#F4F7EE] text-[#141912] overflow-hidden select-none"
+      className="relative w-full pt-6 sm:pt-8 md:pt-10 pb-16 md:pb-24 bg-[#F4F7EE] text-[#141912] overflow-hidden"
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* Soft Ambient Green Glows matching home page */}

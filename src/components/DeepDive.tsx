@@ -3,7 +3,7 @@ import Reveal from './Reveal';
 
 const DeepDive: React.FC = () => {
     return (
-        <section className="py-20 sm:py-28 bg-[#F4F7EE] relative overflow-hidden select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+        <section className="py-20 sm:py-28 bg-[#F4F7EE] relative overflow-hidden" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <div className="absolute top-0 right-0 w-[480px] h-[320px] rounded-full pointer-events-none opacity-40" style={{ background: 'radial-gradient(circle, #E3EDE0 0%, transparent 70%)', filter: 'blur(60px)' }} />
             <div className="container mx-auto px-5 max-w-7xl relative z-10">
                 {/* Header */}

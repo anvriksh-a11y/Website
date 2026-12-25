@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 // ————————————— 10 OFFICIAL AUTHENTIC FULL-COLOR BRAND LOGOS —————————————
 
 export const OpenAILogo: React.FC<{ className?: string }> = ({ className = "h-7" }) => (
-  <div className={`flex items-center gap-2.5 select-none ${className}`}>
+  <div className={`flex items-center gap-2.5 ${className}`}>
     <img 
       src="/images/icons/openai.png" 
       alt="OpenAI Logo" 

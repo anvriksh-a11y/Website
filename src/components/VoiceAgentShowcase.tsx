@@ -5,7 +5,7 @@ import Reveal from './Reveal';
 const VoiceAgentShowcase: React.FC = () => {
   return (
     <section 
-      className="relative pt-12 sm:pt-16 pb-16 sm:pb-24 bg-gradient-to-b from-[#F4F7EE] via-[#E8F0E4] to-[#F1F6EC] select-none overflow-hidden" 
+      className="relative pt-12 sm:pt-16 pb-16 sm:pb-24 bg-gradient-to-b from-[#F4F7EE] via-[#E8F0E4] to-[#F1F6EC] overflow-hidden" 
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* ————— Atmospheric Theme Background Mesh Gradients & Micro-dots ————— */}
@@ -378,7 +378,7 @@ const VoiceAgentShowcase: React.FC = () => {
                 {/* Item two (Left-aligned: Peach Chevron Badge + Audio) */}
                 <div className="flex items-center justify-start gap-x-2.5">
                   <div className="w-[34px] h-[34px] shrink-0 overflow-hidden rounded-full bg-[#E5BC92] flex items-center justify-center text-[#181C20] shadow-xs">
-                    <span className="text-xs font-black tracking-tighter leading-none select-none">❯❯❯</span>
+                    <span className="text-xs font-black tracking-tighter leading-none">❯❯❯</span>
                   </div>
                   <div className="bg-[#EEF2F4] flex items-center justify-between gap-x-2.5 rounded-full px-3.5 py-1.5 border border-[#E2E8F0] shadow-2xs">
                     <span className="text-[#64748B] text-[10px] leading-none font-mono">06:18</span>
@@ -414,7 +414,7 @@ const VoiceAgentShowcase: React.FC = () => {
                 {/* Item four (Left-aligned: Peach Chevron Badge + Audio) */}
                 <div className="flex items-center justify-start gap-x-2.5">
                   <div className="w-[34px] h-[34px] shrink-0 overflow-hidden rounded-full bg-[#E5BC92] flex items-center justify-center text-[#181C20] shadow-xs">
-                    <span className="text-xs font-black tracking-tighter leading-none select-none">❯❯❯</span>
+                    <span className="text-xs font-black tracking-tighter leading-none">❯❯❯</span>
                   </div>
                   <div className="bg-[#EEF2F4] flex items-center justify-between gap-x-2.5 rounded-full px-3.5 py-1.5 border border-[#E2E8F0] shadow-2xs">
                     <span className="text-[#64748B] text-[10px] leading-none font-mono">06:18</span>

@@ -81,7 +81,7 @@ const Integrations: React.FC = () => {
     ];
 
     return (
-        <section ref={sectionRef} className="py-24 sm:py-32 relative overflow-hidden bg-[#F4F7EE] select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+        <section ref={sectionRef} className="py-24 sm:py-32 relative overflow-hidden bg-[#F4F7EE]" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             {/* Background Rings and Ambient Glow */}
             <div className="absolute top-1/2 left-1/4 w-96 h-96 rounded-full pointer-events-none opacity-40" style={{ background: 'radial-gradient(circle, #E3EDE0 0%, transparent 70%)', filter: 'blur(90px)' }} />
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[420px] h-[420px] rounded-full border border-[#D5E1CE] pointer-events-none opacity-60" />

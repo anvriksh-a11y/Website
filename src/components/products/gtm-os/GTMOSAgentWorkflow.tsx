@@ -291,7 +291,7 @@ export const GTMOSAgentWorkflow: React.FC = () => {
   return (
     <section 
       id="workflow-section"
-      className="py-20 sm:py-28 bg-[#F4F7EE] text-[#141912] relative border-t border-[#D5E1CE] select-none"
+      className="py-20 sm:py-28 bg-[#F4F7EE] text-[#141912] relative border-t border-[#D5E1CE]"
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* Background Soft Glows (Clipped safely without clipping sticky children) */}

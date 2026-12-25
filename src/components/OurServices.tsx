@@ -263,7 +263,7 @@ const services: ServiceItem[] = [
 
 const OurServices: React.FC = () => {
     return (
-        <section id="services-section" className="py-20 lg:py-28 relative bg-[#F4F7EE] select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+        <section id="services-section" className="py-20 lg:py-28 relative bg-[#F4F7EE]" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             {/* Subtle organic ambient gradient */}
             <div className="absolute top-0 right-1/4 w-[480px] h-[300px] rounded-full pointer-events-none opacity-40" style={{ background: 'radial-gradient(circle, #E3EDE0 0%, transparent 70%)', filter: 'blur(50px)' }} />
 

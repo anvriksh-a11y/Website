@@ -4,7 +4,7 @@ import Reveal from './Reveal';
 const AIInAction: React.FC = () => {
   return (
     <section 
-      className="relative pt-12 sm:pt-16 pb-20 sm:pb-28 bg-gradient-to-b from-[#F1F6EC] via-[#E8F0E4] to-[#F4F7EE] select-none overflow-hidden" 
+      className="relative pt-12 sm:pt-16 pb-20 sm:pb-28 bg-gradient-to-b from-[#F1F6EC] via-[#E8F0E4] to-[#F4F7EE] overflow-hidden" 
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* ————— Atmospheric Theme Background Mesh Gradients & Micro-dots ————— */}
@@ -125,7 +125,7 @@ const AIInAction: React.FC = () => {
                   />
 
                   {/* Overlapping floating Gemini badge matching reference image */}
-                  <div className="absolute top-10 -left-3 bg-white/95 backdrop-blur-md rounded-2xl p-2.5 border border-[#E2E8F0] shadow-[0_10px_24px_rgba(0,0,0,0.08)] max-w-[145px] select-none">
+                  <div className="absolute top-10 -left-3 bg-white/95 backdrop-blur-md rounded-2xl p-2.5 border border-[#E2E8F0] shadow-[0_10px_24px_rgba(0,0,0,0.08)] max-w-[145px]">
                     <div className="flex items-center gap-1.5 mb-1">
                       <span className="w-5 h-5 rounded-md bg-gradient-to-tr from-blue-500 to-indigo-600 flex items-center justify-center text-white text-[10px]">
                         ✦

@@ -162,7 +162,7 @@ const Home: React.FC = () => {
                 <Integrations />
                 <Pricing />
                 <Testimonials />
-                
+
                 <div className="container mx-auto px-6 max-w-5xl relative z-10 mt-6">
                     <KeyTakeaways takeaways={[
                         "<strong>Enterprise Security:</strong> End-to-end data encryption and strict access controls for all autonomous agent workflows.",
@@ -170,7 +170,7 @@ const Home: React.FC = () => {
                         "<strong>Seamless Scalability:</strong> Transition from zero-code prototyping to pro-code execution without changing platforms."
                     ]} />
                 </div>
-                
+
                 <QuickCallbackCTA
                     source="home_quick_callback"
                     heading="Get a Live Demo or Custom Architecture Quote"

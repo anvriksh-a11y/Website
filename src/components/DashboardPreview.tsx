@@ -11,7 +11,7 @@ const DashboardPreview: React.FC = () => {
   }, []);
 
   return (
-    <section className="pt-2 pb-20 relative z-10 -mt-4 md:-mt-8 bg-[#F4F7EE] select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <section className="pt-2 pb-20 relative z-10 -mt-4 md:-mt-8 bg-[#F4F7EE]" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       <div className="container mx-auto px-5 max-w-7xl">
         <Reveal variant="scale" duration={900}>
           <div className="relative max-w-[960px] mx-auto perspective-1000">

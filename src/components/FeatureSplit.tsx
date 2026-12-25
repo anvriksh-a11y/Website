@@ -11,7 +11,7 @@ interface FeatureSplitProps {
 
 const FeatureSplit: React.FC<FeatureSplitProps> = ({ title, description, imageSrc, reversed = false, children }) => {
   return (
-    <section className="py-20 sm:py-28 bg-[#F4F7EE] border-b border-[#D5E1CE] relative overflow-hidden select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <section className="py-20 sm:py-28 bg-[#F4F7EE] border-b border-[#D5E1CE] relative overflow-hidden" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       <div className="absolute top-1/3 left-0 w-[440px] h-[340px] rounded-full pointer-events-none opacity-40" style={{ background: 'radial-gradient(circle, #E3EDE0 0%, transparent 70%)', filter: 'blur(60px)' }} />
       <div className="container mx-auto px-5 max-w-7xl relative">
         <div className={`flex flex-col ${reversed ? 'md:flex-row-reverse' : 'md:flex-row'} items-center gap-12 lg:gap-16`}>

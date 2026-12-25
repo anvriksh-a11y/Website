@@ -241,7 +241,7 @@ const DataSolutions: React.FC = () => {
           1. HERO SECTION WITH SCROLL REVEAL ANIMATIONS
           ========================================================================= */}
       <section 
-        className="relative pt-28 sm:pt-36 lg:pt-40 pb-16 lg:pb-20 overflow-hidden select-none" 
+        className="relative pt-28 sm:pt-36 lg:pt-40 pb-16 lg:pb-20 overflow-hidden" 
         role="banner"
         aria-label="Cloud Data Engineering Hero"
       >
@@ -327,7 +327,7 @@ const DataSolutions: React.FC = () => {
       <section 
         id="architecture-showcase"
         ref={archRef}
-        className="py-16 sm:py-24 bg-[#E8F0E4]/50 border-y border-[#D5E1CE] relative select-none scroll-mt-24"
+        className="py-16 sm:py-24 bg-[#E8F0E4]/50 border-y border-[#D5E1CE] relative scroll-mt-24"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
@@ -402,7 +402,7 @@ const DataSolutions: React.FC = () => {
       {/* Full-Screen Modal Viewer */}
       {isModalOpen && (
         <div 
-          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 select-none"
+          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4"
           onClick={() => setIsModalOpen(false)}
         >
           <div className="relative max-w-6xl w-full bg-[#0C140E] rounded-3xl p-4 sm:p-6 border border-white/20" onClick={(e) => e.stopPropagation()}>
@@ -427,7 +427,7 @@ const DataSolutions: React.FC = () => {
       {/* =========================================================================
           4. OUR 8 DATA ENGINEERING SERVICES (REDUCED & STREAMLINED)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 relative select-none">
+      <section className="py-16 sm:py-24 relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <Reveal variant="up" className="text-center max-w-3xl mx-auto mb-12">
@@ -507,7 +507,7 @@ const DataSolutions: React.FC = () => {
       {/* =========================================================================
           5. OUR 6-STEP APPROACH (STREAMLINED TIMELINE)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 bg-[#EAEFE5]/60 border-t border-[#D5E1CE] relative select-none">
+      <section className="py-16 sm:py-24 bg-[#EAEFE5]/60 border-t border-[#D5E1CE] relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <Reveal variant="up" className="text-center max-w-3xl mx-auto mb-12">
@@ -572,7 +572,7 @@ const DataSolutions: React.FC = () => {
       {/* =========================================================================
           6. WHY CHOOSE US & KEY TAKEAWAYS
           ========================================================================= */}
-      <section className="py-16 sm:py-24 relative select-none">
+      <section className="py-16 sm:py-24 relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <Reveal variant="up" className="text-center max-w-3xl mx-auto mb-12">
@@ -628,7 +628,7 @@ const DataSolutions: React.FC = () => {
       {/* =========================================================================
           7. HIGH-CONVERTING FINAL CTA
           ========================================================================= */}
-      <section className="py-16 sm:py-24 relative overflow-hidden select-none">
+      <section className="py-16 sm:py-24 relative overflow-hidden">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center relative z-10">
           <Reveal variant="scale" duration={700}>
             <div className="p-8 sm:p-14 rounded-[36px] bg-gradient-to-br from-[#003D2B] via-[#022D20] to-[#011F16] text-white border border-[#CCD8C3]/50 shadow-[0_24px_60px_rgba(0,61,43,0.35)] relative overflow-hidden">

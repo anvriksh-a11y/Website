@@ -298,7 +298,7 @@ const VoicePillCard: React.FC<{
   return (
     <div
       onClick={onClick}
-      className={`flex items-center justify-start rounded-full border bg-white py-1.5 sm:py-2 transition-all duration-300 group hover:scale-[1.03] hover:-translate-y-0.5 shrink-0 select-none cursor-pointer ${
+      className={`flex items-center justify-start rounded-full border bg-white py-1.5 sm:py-2 transition-all duration-300 group hover:scale-[1.03] hover:-translate-y-0.5 shrink-0 cursor-pointer ${
         isThreeCardRow
           ? 'w-[104px] xs:w-[114px] sm:w-[176px] lg:w-[190px] pl-1.5 pr-2 sm:pr-3.5 gap-x-1 sm:gap-x-2.5'
           : 'w-[140px] xs:w-[152px] sm:w-[176px] lg:w-[190px] pl-1.5 pr-2.5 sm:pr-3.5 gap-x-1.5 sm:gap-x-3'
@@ -713,7 +713,7 @@ const CallingAgent: React.FC = () => {
           1. HERO SECTION WITH HOME ANIMATION & ANVRIKSH PALETTE
           ========================================================================= */}
       <section 
-        className="relative pt-28 sm:pt-36 lg:pt-40 pb-16 lg:pb-24 overflow-hidden select-none" 
+        className="relative pt-28 sm:pt-36 lg:pt-40 pb-16 lg:pb-24 overflow-hidden" 
         role="banner"
         aria-label="AI Voice Generator Hero"
       >
@@ -839,7 +839,7 @@ const CallingAgent: React.FC = () => {
                   <svg 
                     id="voice-waveform" 
                     viewBox="0 0 869 60" 
-                    className="w-full h-14 sm:h-16 max-w-[869px] select-none"
+                    className="w-full h-14 sm:h-16 max-w-[869px]"
                     fill="none" 
                     xmlns="http://www.w3.org/2000/svg"
                   >
@@ -922,7 +922,7 @@ const CallingAgent: React.FC = () => {
       {/* =========================================================================
           2. CLIENTS / TRUSTED BRANDS SECTION (Home page ivory strip)
           ========================================================================= */}
-      <section className="py-12 sm:py-16 border-y border-[#D5E1CE] bg-[#EAEFE5]/60 relative overflow-hidden select-none">
+      <section className="py-12 sm:py-16 border-y border-[#D5E1CE] bg-[#EAEFE5]/60 relative overflow-hidden">
         <Reveal variant="up" duration={700} className="max-w-6xl mx-auto px-4 sm:px-6 text-center">
           <p className="text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#4E5B49] mb-8">
             Trusted by 10,000+ creators and forward-thinking enterprises worldwide
@@ -949,7 +949,7 @@ const CallingAgent: React.FC = () => {
           ========================================================================= */}
       <section 
         ref={voiceStyleSectionRef}
-        className="py-20 sm:py-28 relative select-none overflow-hidden"
+        className="py-20 sm:py-28 relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
@@ -1152,7 +1152,7 @@ const CallingAgent: React.FC = () => {
       {/* =========================================================================
           4. INTERACTIVE DTMF & MULTI-LINGUAL CALLING AGENT IVR SIMULATOR
           ========================================================================= */}
-      <section className="py-20 sm:py-28 bg-[#E8F0E4]/50 border-y border-[#D5E1CE] relative select-none">
+      <section className="py-20 sm:py-28 bg-[#E8F0E4]/50 border-y border-[#D5E1CE] relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <Reveal variant="up" duration={700}>
@@ -1549,7 +1549,7 @@ const CallingAgent: React.FC = () => {
       {/* =========================================================================
           5. FEATURES SECTION (Bento grid in white cards)
           ========================================================================= */}
-      <section className="py-20 sm:py-28 relative select-none">
+      <section className="py-20 sm:py-28 relative">
         <Reveal variant="up" duration={750} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -1642,7 +1642,7 @@ const CallingAgent: React.FC = () => {
       {/* =========================================================================
           6. HOW IT WORKS / 4 SIMPLE STEPS
           ========================================================================= */}
-      <section className="py-20 sm:py-28 bg-[#EAEFE5]/60 border-y border-[#D5E1CE] relative select-none">
+      <section className="py-20 sm:py-28 bg-[#EAEFE5]/60 border-y border-[#D5E1CE] relative">
         <Reveal variant="up" duration={750} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -1719,7 +1719,7 @@ const CallingAgent: React.FC = () => {
       {/* =========================================================================
           8. HIGH CONVERTING FINAL CTA (Signature Emerald container)
           ========================================================================= */}
-      <section className="py-20 sm:py-28 relative overflow-hidden select-none">
+      <section className="py-20 sm:py-28 relative overflow-hidden">
         <Reveal variant="scale" duration={700} className="max-w-5xl mx-auto px-4 sm:px-6 text-center relative z-10">
           <div className="p-10 sm:p-16 rounded-[36px] bg-gradient-to-br from-[#003D2B] via-[#022D20] to-[#011F16] text-white border border-[#CCD8C3]/50 shadow-[0_24px_60px_rgba(0,61,43,0.35)] relative overflow-hidden">
             

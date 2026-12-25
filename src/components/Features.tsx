@@ -41,7 +41,7 @@ const Features: React.FC = () => {
     }, []);
 
     return (
-        <div style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }} className="select-none">
+        <div style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }} className="">
             {/* Specialized Agents Horizontal Marquee Section */}
             <section className="py-20 sm:py-28 bg-[#F4F7EE] relative overflow-hidden border-b border-[#D5E1CE]">
                 {/* Section Soft Glow */}

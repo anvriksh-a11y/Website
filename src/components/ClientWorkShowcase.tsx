@@ -82,7 +82,7 @@ const ClientWorkShowcase: React.FC = () => {
   }, []);
 
   return (
-    <section className="relative w-full pt-6 sm:pt-10 pb-0 bg-[#F4F7EE] overflow-hidden select-none">
+    <section className="relative w-full pt-6 sm:pt-10 pb-0 bg-[#F4F7EE] overflow-hidden">
       
       {/* ————————————————— FLEX MARQUEE TRACK ————————————————— */}
       <div className="w-full overflow-hidden">

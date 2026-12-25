@@ -174,7 +174,7 @@ export const GTMOSIntegrations: React.FC = () => {
     <section 
       ref={sectionRef} 
       id="integrations-section" 
-      className="py-24 sm:py-36 relative overflow-hidden bg-[#F4F7EE] select-none border-t border-[#D5E1CE]" 
+      className="py-24 sm:py-36 relative overflow-hidden bg-[#F4F7EE] border-t border-[#D5E1CE]" 
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* Background Concentric Orbital Rings & Ambient Glow matching reference */}

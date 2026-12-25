@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../../components/SEO';
 import Reveal from '../../components/Reveal';
+import RegistrationBadges from '../../components/RegistrationBadges';
 import { BouncingLogoEcosystem } from '../../components/company/PartnerLogos';
 import { 
   Sparkles, 
@@ -92,7 +93,7 @@ export const WhoWeAre: React.FC = () => {
     {
       year: "Q3 2026",
       title: "Formal Incorporation in Karnataka, India",
-      desc: "Officially incorporated as ANVRiksh Tech Solutions LLP (LLPIN: ADA-3944), establishing sovereign engineering governance and compliance standards."
+      desc: "Officially incorporated as ANVRiksh Tech Solutions LLP under Government of India MCA, GST, and Udyam MSME governance standards."
     },
     {
       year: "Q3 2026",
@@ -120,7 +121,7 @@ export const WhoWeAre: React.FC = () => {
 
   return (
     <div 
-      className="min-h-screen text-[#141912] select-none pt-28 sm:pt-36 pb-24 sm:pb-32 overflow-hidden relative" 
+      className="min-h-screen text-[#141912] pt-28 sm:pt-36 pb-24 sm:pb-32 overflow-hidden relative" 
       style={{ 
         fontFamily: "'Plus Jakarta Sans', sans-serif",
         background: 'radial-gradient(135% 120% at 50% -10%, #FFFFFF 0%, #E8F4E5 32%, #DFEFE0 62%, #F5ECE0 100%)'
@@ -171,7 +172,7 @@ export const WhoWeAre: React.FC = () => {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-[#D5E1CE] shadow-xs">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
               <span className="text-[12px] font-bold text-[#003D2B] tracking-tight">
-                ANVRiksh Tech Solutions LLP • LLPIN: ADA-3944
+                ANVRiksh Tech Solutions LLP • MCA, GST &amp; MSME Registered
               </span>
             </div>
 
@@ -413,21 +414,11 @@ export const WhoWeAre: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="mt-8 pt-5 border-t border-[#D5E1CE] flex flex-wrap items-center justify-between gap-3 text-xs">
-                  <a
-                    href="https://www.mca.gov.in/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title="Verify LLPIN ADA-3944 on Government of India Ministry of Corporate Affairs (MCA) Portal"
-                    className="font-mono text-[#4E5B49] hover:text-[#003D2B] transition-colors inline-flex items-center gap-1.5"
-                  >
-                    <span>Government of India MCA LLPIN:</span>
-                    <strong className="text-[#003D2B] underline decoration-[#003D2B]/40 underline-offset-2">ADA-3944</strong>
-                    <i className="fas fa-arrow-up-right-from-square text-[10px] text-[#003D2B]" />
-                  </a>
+                <div className="mt-8 pt-6 border-t border-[#D5E1CE] flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs">
+                  <RegistrationBadges variant="light" />
                   <Link 
                     to="/company/contact-us"
-                    className="inline-flex items-center gap-1 font-bold text-[#003D2B] hover:underline"
+                    className="inline-flex items-center gap-1 font-bold text-[#003D2B] hover:underline shrink-0"
                   >
                     <span>Request Credentials</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -792,9 +783,9 @@ export const WhoWeAre: React.FC = () => {
                     ? 'Every line of code and neural pipeline is designed to eliminate manual toil, protect sender reputation, and scale revenue velocity with zero unnecessary complexity.'
                     : 'ANVRiksh Tech Solutions LLP is recognized for engineering excellence, transparency, and building sovereign intelligent infrastructure for India and the world.'}
                 </p>
-                <div className="pt-2">
-                  <span className="inline-block text-[11px] font-mono font-bold text-[#003D2B] bg-white px-3 py-1 rounded-full border border-[#D5E1CE]">
-                    LLP Registration: ADA-3944
+                <div className="pt-2 flex flex-col items-center gap-2">
+                  <span className="inline-block text-[11px] font-bold text-[#003D2B] bg-white px-3.5 py-1.5 rounded-full border border-[#D5E1CE]">
+                    Govt. of India Registered • MCA LLP • GST • Udyam MSME
                   </span>
                 </div>
               </div>

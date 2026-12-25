@@ -208,7 +208,7 @@ const AgenticAI: React.FC = () => {
 
   return (
     <div
-      className="min-h-screen text-[#141912] select-none pt-28 sm:pt-36 pb-24 sm:pb-32 overflow-hidden relative"
+      className="min-h-screen text-[#141912] pt-28 sm:pt-36 pb-24 sm:pb-32 overflow-hidden relative"
       style={{
         fontFamily: "'Plus Jakarta Sans', sans-serif",
         background: 'radial-gradient(135% 120% at 50% -10%, #FFFFFF 0%, #E8F4E5 32%, #DFEFE0 62%, #F5ECE0 100%)',

@@ -103,7 +103,7 @@ const Hero: React.FC = () => {
 
   return (
     <section 
-      className="relative w-full min-h-[620px] lg:h-screen lg:max-h-[880px] bg-[#F4F7EE] flex flex-col justify-between pt-20 sm:pt-24 pb-4 sm:pb-6 overflow-x-clip select-none"
+      className="relative w-full min-h-[620px] lg:h-screen lg:max-h-[880px] bg-[#F4F7EE] flex flex-col justify-between pt-20 sm:pt-24 pb-4 sm:pb-6 overflow-x-clip"
       style={{ fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" }}
     >
       
@@ -137,7 +137,7 @@ const Hero: React.FC = () => {
             
             {/* Hand-drawn "//" slashes to the left */}
             <span 
-              className="absolute left-0 sm:-left-3 top-0 text-[#6B8361] text-lg sm:text-xl font-bold select-none"
+              className="absolute left-0 sm:-left-3 top-0 text-[#6B8361] text-lg sm:text-xl font-bold"
               style={{ fontFamily: 'Georgia, serif' }}
               aria-hidden="true"
             >

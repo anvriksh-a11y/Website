@@ -77,7 +77,7 @@ const QuickCallbackCTA: React.FC<QuickCallbackCTAProps> = ({
 
   return (
     <section
-      className="py-12 sm:py-16 bg-[#F4F7EE] relative overflow-hidden select-none"
+      className="py-12 sm:py-16 bg-[#F4F7EE] relative overflow-hidden"
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       <div className="container mx-auto px-6 max-w-5xl relative z-10">

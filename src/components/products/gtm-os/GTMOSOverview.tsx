@@ -35,7 +35,7 @@ export const GTMOSOverview: React.FC = () => {
   return (
     <section
       id="modules-section"
-      className="py-20 sm:py-28 bg-[#F4F7EE] text-[#141912] relative overflow-hidden select-none"
+      className="py-20 sm:py-28 bg-[#F4F7EE] text-[#141912] relative overflow-hidden"
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10">

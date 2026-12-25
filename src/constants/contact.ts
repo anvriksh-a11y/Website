@@ -7,6 +7,11 @@ export const COMPANY_DETAILS = {
     legalName: "ANVRiksh Tech Solutions LLP",
     brandName: "ANVRiksh",
     registrationId: "ADA-3944",
+    registrations: {
+        mca: true,
+        gst: true,
+        msmeUdyam: true,
+    },
     email: "info@anvriksh.com",
     // Primary business contact number (used in structured data, footer, and contact page)
     primaryPhone: "+91 86182 93833",

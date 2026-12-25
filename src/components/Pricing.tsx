@@ -40,7 +40,7 @@ const UseCases: React.FC = () => {
     ];
 
     return (
-        <section className="py-20 sm:py-28 bg-[#F4F7EE] overflow-hidden relative select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+        <section className="py-20 sm:py-28 bg-[#F4F7EE] overflow-hidden relative" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <div className="absolute -top-24 left-1/3 w-[560px] h-[280px] rounded-full pointer-events-none opacity-40" style={{ background: 'radial-gradient(ellipse at center, #E3EDE0 0%, transparent 70%)', filter: 'blur(56px)' }} />
             <div className="container mx-auto px-5 mb-14 max-w-7xl relative z-10">
                 <div className="flex flex-col md:flex-row justify-between items-start gap-10">

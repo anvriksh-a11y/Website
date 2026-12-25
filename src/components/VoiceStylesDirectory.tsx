@@ -156,7 +156,7 @@ const VoicePillCard: React.FC<{
   return (
     <div
       onClick={onClick}
-      className={`flex items-center justify-start rounded-full border bg-white py-1.5 sm:py-2 transition-all duration-300 group hover:scale-[1.03] hover:-translate-y-0.5 shrink-0 select-none cursor-pointer ${
+      className={`flex items-center justify-start rounded-full border bg-white py-1.5 sm:py-2 transition-all duration-300 group hover:scale-[1.03] hover:-translate-y-0.5 shrink-0 cursor-pointer ${
         isThreeCardRow
           ? 'w-[104px] xs:w-[114px] sm:w-[176px] lg:w-[190px] pl-1.5 pr-2 sm:pr-3.5 gap-x-1 sm:gap-x-2.5'
           : 'w-[140px] xs:w-[152px] sm:w-[176px] lg:w-[190px] pl-1.5 pr-2.5 sm:pr-3.5 gap-x-1.5 sm:gap-x-3'
@@ -344,7 +344,7 @@ export const VoiceStylesDirectory: React.FC<{
   return (
     <section 
       ref={sectionRef}
-      className={`py-20 sm:py-28 relative select-none overflow-hidden bg-[#F4F7EE] ${className}`}
+      className={`py-20 sm:py-28 relative overflow-hidden bg-[#F4F7EE] ${className}`}
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       {/* Hidden audio element */}

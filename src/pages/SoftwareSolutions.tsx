@@ -167,7 +167,7 @@ const SoftwareSolutions: React.FC = () => {
     };
 
     return (
-        <div className="bg-[#F4F7EE] text-[#141912] font-sans w-full min-h-screen flex flex-col items-center select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+        <div className="bg-[#F4F7EE] text-[#141912] font-sans w-full min-h-screen flex flex-col items-center" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <SEO
                 title="Custom Software, Web Development & SEO/AEO/GEO | ANVRiksh"
                 description="Scale your digital presence with enterprise custom software development, modern web engineering, and our SEO, AEO (Answer Engine) & GEO (Generative Engine) optimization framework."
@@ -217,7 +217,7 @@ const SoftwareSolutions: React.FC = () => {
                             <img
                                 src="/images/software-hero-web-design.png"
                                 alt="Custom software interface shown on a monitor with design and development tools"
-                                className="relative z-10 w-full h-auto select-none mix-blend-darken"
+                                className="relative z-10 w-full h-auto mix-blend-darken"
                                 style={{
                                     maskImage: 'radial-gradient(ellipse 92% 90% at 50% 50%, #000 66%, transparent 100%)',
                                     WebkitMaskImage: 'radial-gradient(ellipse 92% 90% at 50% 50%, #000 66%, transparent 100%)',

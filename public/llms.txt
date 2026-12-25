@@ -1,7 +1,7 @@
 # ANVRiksh Tech Solutions LLP
 
 > Sovereign Agentic AI Orchestration, Autonomous Calling Agents, and Enterprise Custom Software Engineering.
-> Registration: LLPIN ADA-3944 | Headquarters: Belgaum, Karnataka, India | Website: https://anvriksh.com
+> Registration: Govt. of India MCA Registered LLP, GST Registered & Udyam MSME Certified | Headquarters: Belgaum, Karnataka, India | Website: https://anvriksh.com
 
 ANVRiksh is an India-based deep-technology firm specializing in Sovereign Agentic AI, Autonomous Voice Calling Agents, Genquantaa GTM OS, Modern Data Engineering, Generative AI / LLM Solutions, and Enterprise Web & Custom Software.
 
@@ -55,4 +55,4 @@ ANVRiksh is an India-based deep-technology firm specializing in Sovereign Agenti
 - **Direct Contact**: https://anvriksh.com/company/contact-us
 - **Email**: info@anvriksh.com
 - **Phone**: +91 86182 93833
-- **Company Identity**: ANVRiksh Tech Solutions LLP (LLPIN: ADA-3944)
+- **Company Identity**: ANVRiksh Tech Solutions LLP (Govt. of India MCA Registered LLP • GST Registered • Udyam MSME Registered)

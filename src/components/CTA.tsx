@@ -3,7 +3,7 @@ import Reveal from './Reveal';
 
 const CTA: React.FC = () => {
   return (
-    <section className="py-20 sm:py-28 bg-[#F4F7EE] relative select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <section className="py-20 sm:py-28 bg-[#F4F7EE] relative" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       <div className="container mx-auto px-5 max-w-6xl">
         <Reveal variant="scale" duration={850}>
           <div className="relative overflow-hidden rounded-[2.4rem] text-center px-6 sm:px-16 py-16 sm:py-20 bg-gradient-to-br from-[#003D2B] via-[#022D20] to-[#011F16] shadow-[0_24px_64px_rgba(0,61,43,0.30)] border border-[#2D452C]">

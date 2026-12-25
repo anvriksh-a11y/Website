@@ -37,7 +37,7 @@ const marqueeTestimonials = [
 
 const Testimonials: React.FC = () => {
     return (
-        <section className="py-20 sm:py-28 relative overflow-hidden bg-[#F4F7EE] select-none" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+        <section className="py-20 sm:py-28 relative overflow-hidden bg-[#F4F7EE]" style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <div className="absolute -top-20 left-1/2 -translate-x-1/2 w-[760px] h-[380px] rounded-full pointer-events-none opacity-40" style={{ background: 'radial-gradient(ellipse at center, #E3EDE0 0%, transparent 70%)', filter: 'blur(56px)' }} />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10 mb-12 sm:mb-16">
