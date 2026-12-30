@@ -20,6 +20,7 @@ const serviceItems: ServiceDropdownItem[] = [
 const companyItems: { label: string; to: string; icon: string; badge?: string }[] = [
   { label: 'Who We Are', to: '/company/who-we-are', icon: 'fas fa-building' },
   { label: 'Careers', to: '/careers', icon: 'fas fa-briefcase', badge: 'Hiring' },
+  { label: 'ML Hacks Session', to: '/ml-hacks', icon: 'fas fa-laptop-code', badge: '2 Jan' },
   { label: 'Contact Us', to: '/company/contact-us', icon: 'fas fa-envelope' },
 ];
 
@@ -197,7 +198,8 @@ const Navbar: React.FC = () => {
                 className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[13px] font-semibold transition-all duration-200 ${
                   isCompanyOpen ||
                   location.pathname.startsWith('/company') ||
-                  location.pathname === '/careers'
+                  location.pathname === '/careers' ||
+                  location.pathname === '/ml-hacks'
                     ? 'text-[#003D2B] bg-white shadow-xs'
                     : 'text-[#4E5B49] hover:text-[#141912] hover:bg-white/60'
                 }`}
@@ -224,7 +226,7 @@ const Navbar: React.FC = () => {
                     : 'opacity-0 -translate-y-2 pointer-events-none invisible'
                 }`}
               >
-                <div className="w-56 rounded-[20px] p-2 bg-white/95 backdrop-blur-xl border border-[#D5E1CE] shadow-[0_16px_40px_rgba(20,25,18,0.12)] space-y-1">
+                <div className="w-64 rounded-[20px] p-2 bg-white/95 backdrop-blur-xl border border-[#D5E1CE] shadow-[0_16px_40px_rgba(20,25,18,0.12)] space-y-1">
                   {companyItems.map((item) => (
                     <Link
                       key={item.label}
@@ -233,6 +235,8 @@ const Navbar: React.FC = () => {
                         setIsCompanyOpen(false);
                         if (item.to === '/careers') {
                           trackCTA('Careers - Navbar Company Dropdown', '/careers');
+                        } else if (item.to === '/ml-hacks') {
+                          trackCTA('ML Hacks - Navbar Company Dropdown', '/ml-hacks');
                         }
                       }}
                       className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-[13px] font-semibold text-[#141912] hover:text-[#003D2B] hover:bg-[#F4F7EE] transition-all group"

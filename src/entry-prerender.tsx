@@ -22,6 +22,7 @@ import CallingAgent from './pages/CallingAgent';
 import DataSolutions from './pages/DataSolutions';
 import AgenticAI from './pages/AgenticAI';
 import Careers from './pages/Careers';
+import MLHacksSession from './pages/MLHacksSession';
 
 export const ARTICLE_FILES: Record<string, string> = Object.fromEntries(
   Object.entries(articles).map(([slug, meta]) => [slug, meta.file])
@@ -39,6 +40,7 @@ export const PRERENDER_ROUTES: string[] = [
   '/company/who-we-are',
   '/company/contact-us',
   '/careers',
+  '/ml-hacks',
   '/resources/case-studies',
   '/resources/blogs',
   '/resources/ebooks',
@@ -77,6 +79,7 @@ export function renderRoute(
                 <Route path="/company/who-we-are" element={<WhoWeAre />} />
                 <Route path="/company/contact-us" element={<ContactUs />} />
                 <Route path="/careers" element={<Careers />} />
+                <Route path="/ml-hacks" element={<MLHacksSession />} />
                 <Route path="/platform" element={<GenquantaaGTMOS />} />
                 <Route path="/privacy-policy" element={<PrivacyPolicy />} />
                 <Route path="/terms-and-conditions" element={<TermsAndConditions />} />

@@ -25,6 +25,7 @@ const CallingAgent = lazy(() => import('./pages/CallingAgent'));
 const DataSolutions = lazy(() => import('./pages/DataSolutions'));
 const AgenticAI = lazy(() => import('./pages/AgenticAI'));
 const Careers = lazy(() => import('./pages/Careers'));
+const MLHacksSession = lazy(() => import('./pages/MLHacksSession'));
 
 function App() {
   return (
@@ -67,6 +68,9 @@ function App() {
               <Route path="/company/contact-us" element={<ContactUs />} />
               <Route path="/careers" element={<Careers />} />
               <Route path="/company/careers" element={<Navigate to="/careers" replace />} />
+              <Route path="/ml-hacks" element={<MLHacksSession />} />
+              <Route path="/ml-session" element={<Navigate to="/ml-hacks" replace />} />
+              <Route path="/sessions/ml-hacks" element={<Navigate to="/ml-hacks" replace />} />
               <Route path="/company/technical-partners" element={<Navigate to="/company/who-we-are" replace />} />
               <Route path="/platform" element={<GenquantaaGTMOS />} />
               <Route path="/products/genquantaa-gtm-os" element={<Navigate to="/platform" replace />} />
