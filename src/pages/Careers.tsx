@@ -177,7 +177,11 @@ const Careers: React.FC = () => {
       `Why ANVRiksh / Project Highlights:\n${coverNote || 'None added.'}`,
     ].join('\n');
 
+    const emailSubject = `Job Application (${selectedRole.title}) — ${fullName}`;
     const templateParams = {
+      subject: emailSubject,
+      title: emailSubject,
+      reply_to: email,
       user_name: fullName,
       user_email: email,
       user_phone: phone,

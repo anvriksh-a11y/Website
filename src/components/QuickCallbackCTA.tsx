@@ -51,7 +51,11 @@ const QuickCallbackCTA: React.FC<QuickCallbackCTAProps> = ({
     const TEMPLATE_ID = 'template_y98vp1n';
     const PUBLIC_KEY = 'oH3PozDzDNnz1dWJz';
 
+    const emailSubject = `Callback Request (${topic}) — ${name || email}`;
     const templateParams = {
+      subject: emailSubject,
+      title: emailSubject,
+      reply_to: email,
       user_name: name || 'Website Visitor',
       user_email: email,
       user_phone: phone,

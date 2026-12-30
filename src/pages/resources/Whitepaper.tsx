@@ -19,7 +19,11 @@ const Whitepaper: React.FC = () => {
         const TEMPLATE_ID = 'template_y98vp1n';
         const PUBLIC_KEY = 'oH3PozDzDNnz1dWJz';
 
+        const emailSubject = `Whitepaper Download Lead — ${email}`;
         const templateParams = {
+            subject: emailSubject,
+            title: emailSubject,
+            reply_to: email,
             user_name: 'Whitepaper Lead',
             user_email: email,
             user_phone: 'N/A',

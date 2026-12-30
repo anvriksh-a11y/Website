@@ -308,6 +308,16 @@ const ContactUs: React.FC = () => {
                             </div>
 
                             <form ref={form} onSubmit={sendEmail} className="space-y-5">
+                                <input
+                                    type="hidden"
+                                    name="subject"
+                                    value={selectedTopic ? `${selectedTopic} Inquiry` : 'Website Consultation Request'}
+                                />
+                                <input
+                                    type="hidden"
+                                    name="title"
+                                    value={selectedTopic ? `${selectedTopic} Inquiry` : 'Website Consultation Request'}
+                                />
                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                     <div className="space-y-1.5">
                                         <label className="text-xs font-bold text-[#141912] uppercase tracking-wider">

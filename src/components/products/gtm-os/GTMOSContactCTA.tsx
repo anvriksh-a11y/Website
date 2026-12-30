@@ -57,7 +57,11 @@ export const GTMOSContactCTA: React.FC = () => {
       formData.message
     ].join('\n');
 
+    const emailSubject = `Genquantaa GTM OS (${interestedIn}) — ${formData.company || formData.name}`;
     const templateParams = {
+      subject: emailSubject,
+      title: emailSubject,
+      reply_to: formData.email,
       user_name: formData.name,
       user_email: formData.email,
       user_phone: formData.phone || 'N/A',

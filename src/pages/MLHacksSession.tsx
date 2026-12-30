@@ -106,7 +106,11 @@ const MLHacksSession: React.FC = () => {
       `Questions / Expectations: ${question || 'None added'}`,
     ].join('\n');
 
+    const emailSubject = `ML Hacks Registration — ${fullName} (${role})`;
     const templateParams = {
+      subject: emailSubject,
+      title: emailSubject,
+      reply_to: email,
       user_name: fullName,
       user_email: email,
       user_phone: phone,
