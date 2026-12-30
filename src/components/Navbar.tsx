@@ -20,7 +20,7 @@ const serviceItems: ServiceDropdownItem[] = [
 const companyItems: { label: string; to: string; icon: string; badge?: string }[] = [
   { label: 'Who We Are', to: '/company/who-we-are', icon: 'fas fa-building' },
   { label: 'Careers', to: '/careers', icon: 'fas fa-briefcase', badge: 'Hiring' },
-  { label: 'ML Hacks Session', to: '/ml-hacks', icon: 'fas fa-laptop-code', badge: '2 Jan' },
+  { label: 'ML Hacks Session', to: '/ml-hacks', icon: 'fas fa-laptop-code', badge: '3 Jan' },
   { label: 'Contact Us', to: '/company/contact-us', icon: 'fas fa-envelope' },
 ];
 

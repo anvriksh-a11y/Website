@@ -96,7 +96,7 @@ const Footer: React.FC = () => {
                 <li>
                   <Link to="/ml-hacks" className="text-[#A7E2AF] hover:text-white transition-colors flex items-center gap-1.5 font-semibold">
                     <span>ML Hacks Live Session</span>
-                    <span className="text-[9px] uppercase px-1.5 py-0.5 bg-lime-400/20 text-lime-300 rounded font-mono">2 Jan</span>
+                    <span className="text-[9px] uppercase px-1.5 py-0.5 bg-lime-400/20 text-lime-300 rounded font-mono">3 Jan</span>
                   </Link>
                 </li>
               </ul>

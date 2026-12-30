@@ -95,7 +95,7 @@ const MLHacksSession: React.FC = () => {
     const messagePayload = [
       `[LIVE SESSION REGISTRATION — ML HACKS]`,
       `Session: ML HACKS — Build Your First ML Model in 5 Minutes`,
-      `Schedule: Saturday, 2 January 2027 • 6:00 PM IST • Online (Google Meet)`,
+      `Schedule: Sunday, 3 January 2027 • 6:00 PM IST • Online (Google Meet)`,
       `Participant Name: ${fullName}`,
       `Email (for Meet link): ${email}`,
       `Phone / WhatsApp: ${phone}`,
@@ -148,8 +148,8 @@ const MLHacksSession: React.FC = () => {
         name: 'ML HACKS: Build Your First ML Model in 5 Minutes',
         description:
           'Hands-on practical live online session by ANVRiksh Tech Solutions LLP. Learn to build a KNIME workflow, train an ML model, make predictions, evaluate results, and apply a real-world AI/ML use case.',
-        startDate: '2027-01-02T18:00:00+05:30',
-        endDate: '2027-01-02T19:00:00+05:30',
+        startDate: '2027-01-03T18:00:00+05:30',
+        endDate: '2027-01-03T19:00:00+05:30',
         eventAttendanceMode: 'https://schema.org/OnlineEventAttendanceMode',
         eventStatus: 'https://schema.org/EventScheduled',
         isAccessibleForFree: true,
@@ -182,9 +182,9 @@ const MLHacksSession: React.FC = () => {
       style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
     >
       <SEO
-        title="ML HACKS: Build Your First ML Model in 5 Minutes (2 Jan 2027) | ANVRiksh"
-        description="Register for ANVRiksh's free hands-on live session on Saturday, 2 January 2027 at 6:00 PM IST via Google Meet. Download KNIME Analytics Platform and build your first ML model live."
-        keywords="ML Hacks ANVRiksh, Build ML Model KNIME workshop, free machine learning live session India, KNIME workflow tutorial, Google Meet AI ML session 2 January 2027"
+        title="ML HACKS: Build Your First ML Model in 5 Minutes (3 Jan 2027) | ANVRiksh"
+        description="Register for ANVRiksh's free hands-on live session on Sunday, 3 January 2027 at 6:00 PM IST via Google Meet. Download KNIME Analytics Platform and build your first ML model live."
+        keywords="ML Hacks ANVRiksh, Build ML Model KNIME workshop, free machine learning live session India, KNIME workflow tutorial, Google Meet AI ML session 3 January 2027"
         canonicalUrl="https://anvriksh.com/ml-hacks"
         ogImage="/ml_hacks_session_poster.jpg"
         structuredData={structuredData}
@@ -221,7 +221,7 @@ const MLHacksSession: React.FC = () => {
                 </span>
                 <div>
                   <div className="text-[11px] font-bold uppercase tracking-wider text-[#6B7866]">Date</div>
-                  <div className="text-sm font-[800] text-[#141912]">2 January 2027 (Sat)</div>
+                  <div className="text-sm font-[800] text-[#141912]">3 January 2027 (Sun)</div>
                 </div>
               </div>
 
@@ -256,7 +256,7 @@ const MLHacksSession: React.FC = () => {
               <div className="rounded-[28px] overflow-hidden bg-[#061C14] border border-[#1E4735] shadow-[0_20px_50px_rgba(0,61,43,0.18)] p-2.5">
                 <img
                   src="/ml_hacks_session_poster.jpg"
-                  alt="ANVRiksh Presents ML Hacks — Build Your First ML Model in 5 Minutes on 2 January 2027 at 6 PM IST"
+                  alt="ANVRiksh Presents ML Hacks — Build Your First ML Model in 5 Minutes on 3 January 2027 at 6 PM IST"
                   className="w-full h-auto rounded-[20px] object-cover"
                 />
               </div>
@@ -277,7 +277,7 @@ const MLHacksSession: React.FC = () => {
                   </h2>
 
                   <p className="text-sm text-white/80 leading-relaxed">
-                    We will build our live ML workflow inside <strong className="text-white">KNIME Analytics Platform</strong> during the session. Please download and install it before Saturday, 2 January 2027 (6:00 PM IST) so you can build along hands-on.
+                    We will build our live ML workflow inside <strong className="text-white">KNIME Analytics Platform</strong> during the session. Please download and install it before Sunday, 3 January 2027 (6:00 PM IST) so you can build along hands-on.
                   </p>
 
                   <div className="space-y-2 text-xs text-emerald-100/90 bg-white/5 border border-white/10 rounded-2xl p-4">
@@ -460,7 +460,7 @@ const MLHacksSession: React.FC = () => {
                     <div className="p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm space-y-2">
                       <div className="flex items-center gap-2 font-[800]">
                         <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Seat Reserved for ML HACKS (2 Jan 2027 • 6:00 PM IST)!</span>
+                        <span>Seat Reserved for ML HACKS (3 Jan 2027 • 6:00 PM IST)!</span>
                       </div>
                       <p className="text-emerald-800 leading-relaxed">
                         Your registration has been received by our team at <strong>{COMPANY_DETAILS.email}</strong>. We will share your Google Meet invite before the session. Meanwhile, make sure to{' '}
@@ -510,7 +510,7 @@ const MLHacksSession: React.FC = () => {
                   </div>
                   <a
                     href={`https://wa.me/${COMPANY_DETAILS.primaryPhoneRaw}?text=${encodeURIComponent(
-                      'Hi ANVRiksh team, I registered / want details for the ML HACKS live session on 2 Jan 2027.'
+                      'Hi ANVRiksh team, I registered / want details for the ML HACKS live session on 3 Jan 2027.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
