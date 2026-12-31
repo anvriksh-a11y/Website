@@ -23,6 +23,7 @@ import { COMPANY_DETAILS } from '../constants/contact';
 import { trackCTA, trackLead, trackWhatsAppClick } from '../utils/analytics';
 
 const KNIME_DOWNLOAD_URL = 'https://www.knime.com/downloads';
+const WHATSAPP_COMMUNITY_URL = 'https://chat.whatsapp.com/KrESkmwFQoq8nYWkxs00XL?s=cl&p=a&iam=2';
 
 const LEARNING_OUTCOMES = [
   {
@@ -457,23 +458,44 @@ const MLHacksSession: React.FC = () => {
                   </div>
 
                   {status === 'success' && (
-                    <div className="p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm space-y-2">
-                      <div className="flex items-center gap-2 font-[800]">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>Seat Reserved for ML HACKS (3 Jan 2027 • 6:00 PM IST)!</span>
+                    <div className="p-5 sm:p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm space-y-4">
+                      <div className="space-y-1.5">
+                        <div className="flex items-center gap-2 font-[800] text-sm sm:text-base">
+                          <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
+                          <span>Seat Reserved for ML HACKS (3 Jan 2027 • 6:00 PM IST)!</span>
+                        </div>
+                        <p className="text-emerald-800 leading-relaxed">
+                          Your registration has been received by our team at <strong>{COMPANY_DETAILS.email}</strong>. Join the WhatsApp Community below to receive the Google Meet link, session updates, and sample datasets!
+                        </p>
                       </div>
-                      <p className="text-emerald-800 leading-relaxed">
-                        Your registration has been received by our team at <strong>{COMPANY_DETAILS.email}</strong>. We will share your Google Meet invite before the session. Meanwhile, make sure to{' '}
+
+                      <div className="flex flex-col sm:flex-row gap-2.5">
+                        <a
+                          href={WHATSAPP_COMMUNITY_URL}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => {
+                            trackWhatsAppClick('ml_hacks_community_post_submit');
+                            trackCTA('Join ML Hacks WhatsApp Community', WHATSAPP_COMMUNITY_URL);
+                          }}
+                          className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs sm:text-sm font-[800] shadow-md transition-all hover:scale-[1.02] active:scale-[0.98]"
+                        >
+                          <i className="fab fa-whatsapp text-base" />
+                          <span>Join ML Hacks WhatsApp Community</span>
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+
                         <a
                           href={KNIME_DOWNLOAD_URL}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="underline font-bold text-[#003D2B]"
+                          onClick={() => trackCTA('Download KNIME Platform - Success Box', KNIME_DOWNLOAD_URL)}
+                          className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white hover:bg-[#E3EDE0] border border-[#003D2B]/30 text-[#003D2B] text-xs font-bold transition-all"
                         >
-                          download KNIME Analytics Platform
+                          <Download className="w-3.5 h-3.5" />
+                          <span>Download KNIME</span>
                         </a>
-                        .
-                      </p>
+                      </div>
                     </div>
                   )}
 
